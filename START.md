@@ -1,4 +1,4 @@
-# vfxmith 1.0.0-alpha8: a thin, optional kit for Roblox VFX
+# vfxmith 1.0.0: a thin, optional kit for Roblox VFX
 
 You have Roblox Studio through the Studio MCP and your own judgement. That is the real toolset. This folder only
 adds a few helpers that save time. Use any of them, change them, or ignore them all. The effect is yours to design.

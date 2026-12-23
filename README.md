@@ -13,6 +13,13 @@ by frame.
 | **Skills** | `vfx` (router), `vfx-make` (START.md), `vfx-replicate` (experimental: copy a given reference, compare loop), `vfx-find` (compose.py search), `vfx-feedback`, `vfx-study-pack` (safe pack study) |
 | **Pack** | the open-source pack itself, with every script removed: [release download](https://github.com/Frxctured/roblox-vfxmith/releases/tag/pack-v1) (550 files, ~400 MB, optional), contents in [`PACK.md`](PACK.md), safety in [`SECURITY.md`](SECURITY.md). Agents fetch it with `kit/scripts/get_pack.py` and cut any card's effect into Studio with `rbxcut.py --id <id> --studio` |
 
+## vfxmith 1.0.0
+The first full 1.0 release. The kit is the same as in alpha8. What changed is the open-source pack: **it no longer
+contains any scripts**, so nothing in it can run code in your game. The effects, their attributes and every
+library card work as before; effects that were driven by their own scripts no longer play by themselves.
+[`SECURITY.md`](SECURITY.md) lists what was removed. Pack downloads made with an older plugin version fail with a
+checksum error: update the plugin first.
+
 ## vfxmith 1.0.0-alpha8 (lab test build)
 **Replicate mode is marked experimental.** Fair tests (alpha6-alpha8, built from recordings only) never matched the
 originals well enough: close from the recording's camera but flat from other angles, or real 3D but missing detail.
