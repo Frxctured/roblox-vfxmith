@@ -2,21 +2,21 @@ path,size_kb,status,effects,forge,notes
 190 OS (Oct 2024-Mar 2026)/Aahh.rbxm,6,included,1,,
 190 OS (Oct 2024-Mar 2026)/AizenBoxOSitsonetexture.rbxm,5,included,1,,
 190 OS (Oct 2024-Mar 2026)/Animations3.rbxm,85,included,0,,
-190 OS (Oct 2024-Mar 2026)/Astral Sword.rbxl,334,included,1,,
+190 OS (Oct 2024-Mar 2026)/Astral Sword.rbxl,130,CLEANED,1,,"120 scripts emptied, web requests or package auto-update switched off"
 190 OS (Oct 2024-Mar 2026)/Azl Dialog (1).rbxm,19,duplicate,0,,byte-identical to 2026 OS Jan-April (part 2)/Azl Dialog.rbxm
 190 OS (Oct 2024-Mar 2026)/BEEAMMMM.rbxm,8,included,1,,
-190 OS (Oct 2024-Mar 2026)/BOX BOX BOX.rbxm,8,included,0,,
+190 OS (Oct 2024-Mar 2026)/BOX BOX BOX.rbxm,8,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 190 OS (Oct 2024-Mar 2026)/Bankai.rbxl,9388,included,7,,
 190 OS (Oct 2024-Mar 2026)/Beam slash os 2.rbxm,6,included,1,,
 190 OS (Oct 2024-Mar 2026)/Beams.rbxm,5,included,5,,
 190 OS (Oct 2024-Mar 2026)/Big hammer thing with rigged chain by dull.rbxm,21,included,0,,
-190 OS (Oct 2024-Mar 2026)/Black White.rbxl,200,included,13,,
-190 OS (Oct 2024-Mar 2026)/BlackHoleRocks-OpenSource.rbxm,4,included,0,,
-190 OS (Oct 2024-Mar 2026)/Both 3D crack Methods.rbxl,94,included,0,,
-190 OS (Oct 2024-Mar 2026)/CREATIONAURA.rbxm,20,included,1,,
-190 OS (Oct 2024-Mar 2026)/Chara Giveaway.rbxm,162,included,11,authored with VFX Forge attributes (530 instances),
-190 OS (Oct 2024-Mar 2026)/ChildEmporerVFX.rbxm,226,included,1,authored with VFX Forge attributes (115 instances),
-190 OS (Oct 2024-Mar 2026)/Cinnamon.rbxl,476,included,24,,
+190 OS (Oct 2024-Mar 2026)/Black White.rbxl,201,CLEANED,13,,26 code snippets in text values emptied
+190 OS (Oct 2024-Mar 2026)/BlackHoleRocks-OpenSource.rbxm,4,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
+190 OS (Oct 2024-Mar 2026)/Both 3D crack Methods.rbxl,79,CLEANED,0,,4 scripts emptied
+190 OS (Oct 2024-Mar 2026)/CREATIONAURA.rbxm,20,CLEANED,1,,1 script emptied
+190 OS (Oct 2024-Mar 2026)/Chara Giveaway.rbxm,166,CLEANED,11,authored with VFX Forge attributes (530 instances),10 code snippets in text values emptied
+190 OS (Oct 2024-Mar 2026)/ChildEmporerVFX.rbxm,219,CLEANED,1,authored with VFX Forge attributes (115 instances),2 scripts emptied
+190 OS (Oct 2024-Mar 2026)/Cinnamon.rbxl,287,CLEANED,24,,"75 scripts emptied, web requests or package auto-update switched off"
 190 OS (Oct 2024-Mar 2026)/Claw_Slash.rbxm,7,included,1,,
 190 OS (Oct 2024-Mar 2026)/Collapsing Nebula - Harlequin.rbxm,25,included,1,,
 190 OS (Oct 2024-Mar 2026)/Color Practice FIREBALL.rbxm,10,included,2,,
@@ -24,22 +24,22 @@ path,size_kb,status,effects,forge,notes
 190 OS (Oct 2024-Mar 2026)/Curseenergy.rbxm,17,included,1,,
 190 OS (Oct 2024-Mar 2026)/DIAMOND SCYTHE.rbxm,96,included,1,,
 190 OS (Oct 2024-Mar 2026)/Day1OS.rbxm,13,included,1,authored with VFX Forge attributes (3 instances),
-190 OS (Oct 2024-Mar 2026)/DiamondUI.luau,7,included,,,
-190 OS (Oct 2024-Mar 2026)/Domain-OpenSource.rbxl,186,included,1,,
+190 OS (Oct 2024-Mar 2026)/DiamondUI.luau,7,EXCLUDED,,,"only code (a module or script system, no effect in it): left out of the script-free edition"
+190 OS (Oct 2024-Mar 2026)/Domain-OpenSource.rbxl,175,CLEANED,1,,12 scripts emptied
 190 OS (Oct 2024-Mar 2026)/Duo leveling FreeFireMax.rbxm,765,included,0,,
-190 OS (Oct 2024-Mar 2026)/EVENT PLACE.rbxl,261,included,16,,
+190 OS (Oct 2024-Mar 2026)/EVENT PLACE.rbxl,194,CLEANED,16,,"36 scripts emptied, web requests or package auto-update switched off"
 190 OS (Oct 2024-Mar 2026)/Elemental Orbs OS.rbxm,79,included,8,,
 190 OS (Oct 2024-Mar 2026)/Elemental Orbs.rbxm,79,included,1,,
-190 OS (Oct 2024-Mar 2026)/Emote System.rbxm,37,included,0,,
+190 OS (Oct 2024-Mar 2026)/Emote System.rbxm,26,CLEANED,0,,3 scripts emptied
 190 OS (Oct 2024-Mar 2026)/Error_Spawn.rbxm,14,included,1,,
-190 OS (Oct 2024-Mar 2026)/ExplosionVFX.rbxm,9,included,1,,
+190 OS (Oct 2024-Mar 2026)/ExplosionVFX.rbxm,9,CLEANED,1,,1 script emptied
 190 OS (Oct 2024-Mar 2026)/FLOOR6.rbxm,7,included,1,,
 190 OS (Oct 2024-Mar 2026)/FantasyForest.rbxl,3697,included,1,,
 190 OS (Oct 2024-Mar 2026)/Fire.rbxm,6,included,1,,
 190 OS (Oct 2024-Mar 2026)/FireBeam.rbxm,9,included,1,,
 190 OS (Oct 2024-Mar 2026)/FireTowers.rbxm,12,included,3,,
 190 OS (Oct 2024-Mar 2026)/FireballSPEEDRUN.rbxm,7,included,1,,
-190 OS (Oct 2024-Mar 2026)/Fireboom.rbxl,200,included,1,,
+190 OS (Oct 2024-Mar 2026)/Fireboom.rbxl,113,CLEANED,1,,56 scripts emptied
 190 OS (Oct 2024-Mar 2026)/Forest of Seasons by Sinister unfinished (1).rbxl,164,duplicate,0,,byte-identical to 2026 OS Mar-April/Forest of Seasons by Sinister unfinished.rbxl
 190 OS (Oct 2024-Mar 2026)/Frozen Ripple (1).rbxm,477,included,1,,
 190 OS (Oct 2024-Mar 2026)/GMs_Meshes.rbxm,122,included,0,,
@@ -51,83 +51,83 @@ path,size_kb,status,effects,forge,notes
 190 OS (Oct 2024-Mar 2026)/HolyMeshTrinity.rbxl,98,included,0,,
 190 OS (Oct 2024-Mar 2026)/Igris[GiveAway by.DahPatave].rbxm,379,included,1,,
 190 OS (Oct 2024-Mar 2026)/Jingliu.rbxl,231,EXCLUDED,13,,ripped from a live game with an exploit SaveInstance tool + decompiler (not open source)
-190 OS (Oct 2024-Mar 2026)/Knockoff sols rng aura.rbxl,477,included,1,,
+190 OS (Oct 2024-Mar 2026)/Knockoff sols rng aura.rbxl,477,CLEANED,1,,1 script emptied
 190 OS (Oct 2024-Mar 2026)/La Sangre.rbxl,350,included,1,,
 190 OS (Oct 2024-Mar 2026)/Lesbian swords for lesbian people.rbxm,5,included,0,,
 190 OS (Oct 2024-Mar 2026)/Longsword.rbxm,67,included,1,,
 190 OS (Oct 2024-Mar 2026)/MapBy7amm (1) (1).rbxl,731,duplicate,0,,byte-identical to 2026 OS Mar-April/MapBy7amm (1).rbxl
 190 OS (Oct 2024-Mar 2026)/Mesh type beam.rbxm,5,included,1,,
-190 OS (Oct 2024-Mar 2026)/MeshAnimator.rbxm,2,included,0,,
-190 OS (Oct 2024-Mar 2026)/Meteorite of Astel.rbxl,72,included,1,,
-190 OS (Oct 2024-Mar 2026)/Mildly wet projectiles.rbxl,299,included,1,,
-190 OS (Oct 2024-Mar 2026)/Missile Sequence.rbxm,120,included,1,,
+190 OS (Oct 2024-Mar 2026)/MeshAnimator.rbxm,2,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
+190 OS (Oct 2024-Mar 2026)/Meteorite of Astel.rbxl,70,CLEANED,1,,3 scripts emptied
+190 OS (Oct 2024-Mar 2026)/Mildly wet projectiles.rbxl,95,CLEANED,1,,"119 scripts emptied, web requests or package auto-update switched off"
+190 OS (Oct 2024-Mar 2026)/Missile Sequence.rbxm,85,CLEANED,1,,13 scripts emptied
 190 OS (Oct 2024-Mar 2026)/Mountains lol (1).rbxl,115,duplicate,0,,byte-identical to 2026 OS Mar-April/Mountains lol.rbxl
-190 OS (Oct 2024-Mar 2026)/NukeKaboom.rbxl,79,included,1,,
-190 OS (Oct 2024-Mar 2026)/OS with cool stuff in it.rbxl,403,included,7,,
+190 OS (Oct 2024-Mar 2026)/NukeKaboom.rbxl,70,CLEANED,1,,9 scripts emptied
+190 OS (Oct 2024-Mar 2026)/OS with cool stuff in it.rbxl,272,CLEANED,7,,"48 scripts emptied, 7 code snippets in text values emptied, web requests or package auto-update switched off"
 190 OS (Oct 2024-Mar 2026)/OnGoob.rbxm,243,included,21,,
-190 OS (Oct 2024-Mar 2026)/Place1.rbxl,440,included,0,,
+190 OS (Oct 2024-Mar 2026)/Place1.rbxl,420,CLEANED,0,,"7 scripts emptied, 10 code snippets in text values emptied"
 190 OS (Oct 2024-Mar 2026)/Pollux at Home.rbxm,11,included,1,,
 190 OS (Oct 2024-Mar 2026)/Portal.rbxm,148,included,1,,
-190 OS (Oct 2024-Mar 2026)/Purple arcane showcase.rbxm,97,included,7,,
-190 OS (Oct 2024-Mar 2026)/QTEModule.rbxm,5,included,0,,
+190 OS (Oct 2024-Mar 2026)/Purple arcane showcase.rbxm,61,CLEANED,7,,13 scripts emptied
+190 OS (Oct 2024-Mar 2026)/QTEModule.rbxm,5,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 190 OS (Oct 2024-Mar 2026)/QuakePunch.rbxm,29,included,1,,
 190 OS (Oct 2024-Mar 2026)/Raime.blend,34672,included,,,
 190 OS (Oct 2024-Mar 2026)/RaimeKnight.rbxm,84,included,0,,
-190 OS (Oct 2024-Mar 2026)/Ranked.rbxl,5978,CLEANED,89,,"Discord webhook token removed from ServerStorage/Modules/Utility (the game posted messages to its author's Discord); full game: has admin commands, ip-api.com server-location lookup and an unused web proxy module"
+190 OS (Oct 2024-Mar 2026)/Ranked.rbxl,4648,CLEANED,89,,"840 scripts emptied, web requests or package auto-update switched off; Discord webhook token removed"
 190 OS (Oct 2024-Mar 2026)/RedFidgetSpinnerwow.rbxm,58,included,1,,
 190 OS (Oct 2024-Mar 2026)/RedSpear (1).rbxm,8,duplicate,1,,byte-identical to 190 OS (Oct 2024-Mar 2026)/RedSpear.rbxm
 190 OS (Oct 2024-Mar 2026)/RedSpear.rbxm,8,included,0,,
 190 OS (Oct 2024-Mar 2026)/RoVfx Flame Slop.rbxm,8,included,1,,
-190 OS (Oct 2024-Mar 2026)/Rock Module Plus Updated.rbxm,11,included,0,,
+190 OS (Oct 2024-Mar 2026)/Rock Module Plus Updated.rbxm,11,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 190 OS (Oct 2024-Mar 2026)/STARSSSS.rbxm,7,included,1,,
 190 OS (Oct 2024-Mar 2026)/Sae vfx.rbxm,24,included,1,,
-190 OS (Oct 2024-Mar 2026)/Samurai.rbxl,1044,included,27,,
-190 OS (Oct 2024-Mar 2026)/Sancho Set.rbxl,479,included,2,authored with VFX Forge attributes (32 instances),
-190 OS (Oct 2024-Mar 2026)/Sandevistan_AFTERIMAGES.rbxl,201,included,1,,
+190 OS (Oct 2024-Mar 2026)/Samurai.rbxl,936,CLEANED,27,,"121 scripts emptied, web requests or package auto-update switched off"
+190 OS (Oct 2024-Mar 2026)/Sancho Set.rbxl,503,CLEANED,2,authored with VFX Forge attributes (32 instances),"10 scripts emptied, 35 code snippets in text values emptied"
+190 OS (Oct 2024-Mar 2026)/Sandevistan_AFTERIMAGES.rbxl,182,CLEANED,1,,"46 scripts emptied, web requests or package auto-update switched off"
 190 OS (Oct 2024-Mar 2026)/Sjwshittystuff.rbxm,12,included,1,,
-190 OS (Oct 2024-Mar 2026)/SkyboxAnimatorV3.rbxm,23,included,0,,
+190 OS (Oct 2024-Mar 2026)/SkyboxAnimatorV3.rbxm,12,CLEANED,0,,6 scripts emptied
 190 OS (Oct 2024-Mar 2026)/SnowSlam.rbxm,256,included,1,,
 190 OS (Oct 2024-Mar 2026)/Space made by tuf.rbxm,45,included,1,,
 190 OS (Oct 2024-Mar 2026)/Spears.rbxm,64,included,0,,
 190 OS (Oct 2024-Mar 2026)/Star Explosion.rbxm,7,included,1,,
-190 OS (Oct 2024-Mar 2026)/Star or Constellation Trail Effect.rbxm,15,included,1,,
-190 OS (Oct 2024-Mar 2026)/Stylized Fireball Explosion.rbxl,147,included,4,authored with VFX Forge attributes (163 instances),
+190 OS (Oct 2024-Mar 2026)/Star or Constellation Trail Effect.rbxm,9,CLEANED,1,,3 scripts emptied
+190 OS (Oct 2024-Mar 2026)/Stylized Fireball Explosion.rbxl,144,CLEANED,4,authored with VFX Forge attributes (163 instances),"3 scripts emptied, 2 code snippets in text values emptied"
 190 OS (Oct 2024-Mar 2026)/StylizedAssets.rbxm,39,included,1,,
 190 OS (Oct 2024-Mar 2026)/Sukuna Aura (1).rbxm,985,duplicate,0,authored with VFX Forge attributes (51 instances),byte-identical to 2026 OS Jan-April (part 2)/Sukuna Aura.rbxm
 190 OS (Oct 2024-Mar 2026)/SunOS.rbxm,8,included,1,authored with VFX Forge attributes (9 instances),
 190 OS (Oct 2024-Mar 2026)/Tap.rbxm,28,EXCLUDED,1,,ripped from a live game with an exploit SaveInstance tool + decompiler (not open source)
-190 OS (Oct 2024-Mar 2026)/TesseractAnimator(Beam_Variant).rbxm,14,included,1,,
-190 OS (Oct 2024-Mar 2026)/TesseractAnimator.rbxm,14,included,0,,
-190 OS (Oct 2024-Mar 2026)/TestEg.rbxm,7,included,0,,
+190 OS (Oct 2024-Mar 2026)/TesseractAnimator(Beam_Variant).rbxm,8,CLEANED,1,,2 scripts emptied
+190 OS (Oct 2024-Mar 2026)/TesseractAnimator.rbxm,7,CLEANED,0,,2 scripts emptied
+190 OS (Oct 2024-Mar 2026)/TestEg.rbxm,7,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 190 OS (Oct 2024-Mar 2026)/The Void by TUF.rbxm,45,included,1,,
 190 OS (Oct 2024-Mar 2026)/ThorpSmoke.rbxm,6,included,1,,
 190 OS (Oct 2024-Mar 2026)/Those who wally.rbxm,76,included,1,,
 190 OS (Oct 2024-Mar 2026)/Triggerstuff.rbxl,110,included,7,,
-190 OS (Oct 2024-Mar 2026)/Unfinished.rbxm,109,included,1,,
-190 OS (Oct 2024-Mar 2026)/VFX_MASTERSTUDY.rbxl,80,included,1,,
+190 OS (Oct 2024-Mar 2026)/Unfinished.rbxm,103,CLEANED,1,,1 script emptied
+190 OS (Oct 2024-Mar 2026)/VFX_MASTERSTUDY.rbxl,84,CLEANED,1,,"1 script emptied, 10 code snippets in text values emptied"
 190 OS (Oct 2024-Mar 2026)/Variaton Cannon's.rbxm,104,included,4,,
 190 OS (Oct 2024-Mar 2026)/VenomFang.rbxm,166,included,0,,
-190 OS (Oct 2024-Mar 2026)/Vergil.rbxm,362,included,14,authored with VFX Forge attributes (643 instances),
+190 OS (Oct 2024-Mar 2026)/Vergil.rbxm,362,CLEANED,14,authored with VFX Forge attributes (643 instances),9 code snippets in text values emptied
 190 OS (Oct 2024-Mar 2026)/VergilBeam.rbxm,4,included,8,,
 190 OS (Oct 2024-Mar 2026)/WALL COMBO (OS).rbxl,135,included,5,,
 190 OS (Oct 2024-Mar 2026)/Why should I script it when I don't even love yall.rbxm,6,included,1,,
-190 OS (Oct 2024-Mar 2026)/World Shatterer (1).rbxm,36,included,1,,
-190 OS (Oct 2024-Mar 2026)/abyss dragon.rbxl,107,included,1,,
+190 OS (Oct 2024-Mar 2026)/World Shatterer (1).rbxm,29,CLEANED,1,,7 scripts emptied
+190 OS (Oct 2024-Mar 2026)/abyss dragon.rbxl,103,CLEANED,1,,2 scripts emptied
 190 OS (Oct 2024-Mar 2026)/aguhaha.rbxm,27,included,1,,
 190 OS (Oct 2024-Mar 2026)/atraertaeratstudy.rbxm,6,included,1,,
 190 OS (Oct 2024-Mar 2026)/axe kick finisher giveaway.rbxl,184,included,0,,
 190 OS (Oct 2024-Mar 2026)/balls!!!! yess!!!!.rbxm,5,included,2,,
 190 OS (Oct 2024-Mar 2026)/blood slash.rbxm,10,included,1,authored with VFX Forge attributes (26 instances),
 190 OS (Oct 2024-Mar 2026)/bloodexplosionVFX.rbxm,6,included,1,,
-190 OS (Oct 2024-Mar 2026)/bloody orbs.rbxl,11914,included,387,,
+190 OS (Oct 2024-Mar 2026)/bloody orbs.rbxl,11707,CLEANED,387,,"130 scripts emptied, web requests or package auto-update switched off"
 190 OS (Oct 2024-Mar 2026)/blue energy.rbxm,6,included,1,,
 190 OS (Oct 2024-Mar 2026)/blueballs.rbxm,41,included,3,,
-190 OS (Oct 2024-Mar 2026)/capeass.rbxm,179,included,0,,
-190 OS (Oct 2024-Mar 2026)/christmaswowwowow.rbxl,234,included,16,authored with VFX Forge attributes (227 instances),
+190 OS (Oct 2024-Mar 2026)/capeass.rbxm,179,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
+190 OS (Oct 2024-Mar 2026)/christmaswowwowow.rbxl,232,CLEANED,16,authored with VFX Forge attributes (227 instances),"1 script emptied, 10 code snippets in text values emptied"
 190 OS (Oct 2024-Mar 2026)/cool skibvidi vfx.rbxm,10,included,2,,
 190 OS (Oct 2024-Mar 2026)/cubeCombo.rbxm,6,included,1,,
 190 OS (Oct 2024-Mar 2026)/cursed energy.rbxm,17,included,1,,
-190 OS (Oct 2024-Mar 2026)/dragonorbzz.rbxl,323,included,1,,
+190 OS (Oct 2024-Mar 2026)/dragonorbzz.rbxl,112,CLEANED,1,,"138 scripts emptied, web requests or package auto-update switched off"
 190 OS (Oct 2024-Mar 2026)/dxd spear by dull.rbxm,102,included,1,,
 190 OS (Oct 2024-Mar 2026)/fireball.rbxm,6,included,1,,
 190 OS (Oct 2024-Mar 2026)/fixednormals.rbxm,4,included,0,,
@@ -137,40 +137,40 @@ path,size_kb,status,effects,forge,notes
 190 OS (Oct 2024-Mar 2026)/giantgoldportal.rbxm,9,included,1,,
 190 OS (Oct 2024-Mar 2026)/hehewhe.rbxm,8,included,1,,
 190 OS (Oct 2024-Mar 2026)/hh.rbxm,161,included,0,,
-190 OS (Oct 2024-Mar 2026)/hole.rbxl,66,included,2,,
+190 OS (Oct 2024-Mar 2026)/hole.rbxl,66,CLEANED,2,,3 code snippets in text values emptied
 190 OS (Oct 2024-Mar 2026)/holy sword by dull.rbxm,69,included,0,,
 190 OS (Oct 2024-Mar 2026)/icastmoon.rbxm,8,included,1,,
 190 OS (Oct 2024-Mar 2026)/ice hot (1).rbxm,31,duplicate,0,,byte-identical to 2026 OS Jan-April (part 2)/ice hot.rbxm
 190 OS (Oct 2024-Mar 2026)/icy.rbxm,24,included,1,,
-190 OS (Oct 2024-Mar 2026)/idk what this is.rbxl,265,included,4,,
+190 OS (Oct 2024-Mar 2026)/idk what this is.rbxl,259,CLEANED,4,,1 script emptied
 190 OS (Oct 2024-Mar 2026)/idk.rbxm,477,included,1,,
 190 OS (Oct 2024-Mar 2026)/iso_textures.rbxl,11910,EXCLUDED,76,,ripped from a live game with an exploit SaveInstance tool + decompiler (not open source)
 190 OS (Oct 2024-Mar 2026)/jjk thing rework (1).rbxm,17,duplicate,0,,byte-identical to 2026 OS Jan-April (part 2)/jjk thing rework.rbxm
-190 OS (Oct 2024-Mar 2026)/king goku is the best cutscene.rbxm,441,included,2,,
-190 OS (Oct 2024-Mar 2026)/kuruhohitsugi os.rbxl,226,included,1,,
-190 OS (Oct 2024-Mar 2026)/lightningburst.rbxl,151,included,20,,
-190 OS (Oct 2024-Mar 2026)/lightningos.rbxl,92,included,3,,
-190 OS (Oct 2024-Mar 2026)/lilac burst.rbxl,99,included,1,,
+190 OS (Oct 2024-Mar 2026)/king goku is the best cutscene.rbxm,430,CLEANED,2,,2 scripts emptied
+190 OS (Oct 2024-Mar 2026)/kuruhohitsugi os.rbxl,224,CLEANED,1,,1 script emptied
+190 OS (Oct 2024-Mar 2026)/lightningburst.rbxl,124,CLEANED,20,,23 scripts emptied
+190 OS (Oct 2024-Mar 2026)/lightningos.rbxl,80,CLEANED,3,,6 scripts emptied
+190 OS (Oct 2024-Mar 2026)/lilac burst.rbxl,88,CLEANED,1,,11 scripts emptied
 190 OS (Oct 2024-Mar 2026)/linearpunch.rbxm,37,included,0,,
 190 OS (Oct 2024-Mar 2026)/maximum red.rbxm,48,included,1,,
 190 OS (Oct 2024-Mar 2026)/mesh and vfx.rbxm,16,included,1,,
-190 OS (Oct 2024-Mar 2026)/monarch (1).rbxm,35,included,27,,
-190 OS (Oct 2024-Mar 2026)/movement system.rbxm,7,included,0,,
-190 OS (Oct 2024-Mar 2026)/negative highlights.rbxl,98,included,2,,
+190 OS (Oct 2024-Mar 2026)/monarch (1).rbxm,35,CLEANED,27,,6 scripts emptied
+190 OS (Oct 2024-Mar 2026)/movement system.rbxm,7,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
+190 OS (Oct 2024-Mar 2026)/negative highlights.rbxl,92,CLEANED,2,,11 scripts emptied
 190 OS (Oct 2024-Mar 2026)/oldlighting.rbxm,4,included,0,,
-190 OS (Oct 2024-Mar 2026)/oragnecubething.rbxm,12,included,1,,
+190 OS (Oct 2024-Mar 2026)/oragnecubething.rbxm,11,CLEANED,1,,3 scripts emptied
 190 OS (Oct 2024-Mar 2026)/os (1).rbxm,111,included,1,authored with VFX Forge attributes (78 instances),
 190 OS (Oct 2024-Mar 2026)/peak floor.rbxm,4,included,1,,
-190 OS (Oct 2024-Mar 2026)/pizza sword.rbxm,37,included,1,,
+190 OS (Oct 2024-Mar 2026)/pizza sword.rbxm,37,CLEANED,1,,1 script emptied
 190 OS (Oct 2024-Mar 2026)/prototypebeam.rbxm,47,included,1,,
 190 OS (Oct 2024-Mar 2026)/purple (1).rbxm,6,included,1,,
 190 OS (Oct 2024-Mar 2026)/quick arena thingy.rbxm,36,included,0,,
-190 OS (Oct 2024-Mar 2026)/raiden.rbxm,242,included,0,,
+190 OS (Oct 2024-Mar 2026)/raiden.rbxm,236,CLEANED,0,,1 script emptied
 190 OS (Oct 2024-Mar 2026)/realistic-ish-grainy-ish-rough-ish floor.rbxm,4,included,1,,
 190 OS (Oct 2024-Mar 2026)/red vfx.rbxm,6,included,1,,
 190 OS (Oct 2024-Mar 2026)/reversalredOS (1).rbxl,357,duplicate,1,,byte-identical to 190 OS (Oct 2024-Mar 2026)/reversalredOS.rbxl
-190 OS (Oct 2024-Mar 2026)/reversalredOS.rbxl,357,included,0,,
-190 OS (Oct 2024-Mar 2026)/skunera OS.rbxl,930,included,5,,
+190 OS (Oct 2024-Mar 2026)/reversalredOS.rbxl,358,CLEANED,0,,"1 script emptied, 7 code snippets in text values emptied"
+190 OS (Oct 2024-Mar 2026)/skunera OS.rbxl,917,CLEANED,5,,7 scripts emptied
 190 OS (Oct 2024-Mar 2026)/slashcut.rbxm,6,included,1,,
 190 OS (Oct 2024-Mar 2026)/slashes for uuu.rbxm,8,included,1,,
 190 OS (Oct 2024-Mar 2026)/so1aqtL.rbxm,7,included,1,,
@@ -179,31 +179,31 @@ path,size_kb,status,effects,forge,notes
 190 OS (Oct 2024-Mar 2026)/splashes.rbxm,6,included,0,,
 190 OS (Oct 2024-Mar 2026)/sprit shot.rbxm,11,included,0,,
 190 OS (Oct 2024-Mar 2026)/sun1.rbxm,7,included,1,,
-190 OS (Oct 2024-Mar 2026)/suppp.rbxm,32,included,3,,
+190 OS (Oct 2024-Mar 2026)/suppp.rbxm,32,CLEANED,3,,2 scripts emptied
 190 OS (Oct 2024-Mar 2026)/swirlimage.rbxm,4,included,0,,
 190 OS (Oct 2024-Mar 2026)/sword aura.rbxm,12,included,1,,
-190 OS (Oct 2024-Mar 2026)/takebeams.rbxl,267,included,1,authored with VFX Forge attributes (110 instances),
-190 OS (Oct 2024-Mar 2026)/test.rbxl,2063,included,1,,
+190 OS (Oct 2024-Mar 2026)/takebeams.rbxl,267,CLEANED,1,authored with VFX Forge attributes (110 instances),"1 script emptied, 8 code snippets in text values emptied, web requests or package auto-update switched off"
+190 OS (Oct 2024-Mar 2026)/test.rbxl,2052,CLEANED,1,,"26 scripts emptied, web requests or package auto-update switched off"
 190 OS (Oct 2024-Mar 2026)/ugly beam thing lol.rbxm,7,included,1,,
 190 OS (Oct 2024-Mar 2026)/uhh.rbxm,39,included,0,,
 190 OS (Oct 2024-Mar 2026)/volcanic.rbxm,14,included,2,,
 190 OS (Oct 2024-Mar 2026)/wally west.rbxm,16,included,1,,
-190 OS (Oct 2024-Mar 2026)/zzzanimpractice.rbxl,377,included,11,,
-2026 OS Jan-April (part 2)/14328968969.rbxm,116,included,0,,
+190 OS (Oct 2024-Mar 2026)/zzzanimpractice.rbxl,368,CLEANED,11,,4 scripts emptied
+2026 OS Jan-April (part 2)/14328968969.rbxm,116,EXCLUDED,0,,"a Studio plugin: only code, left out of the script-free edition"
 2026 OS Jan-April (part 2)/2AurasOS.rbxm,27,included,1,,
 2026 OS Jan-April (part 2)/AnemoiaAndLighting.rbxm,44,included,1,,
-2026 OS Jan-April (part 2)/Azl Dialog.rbxm,19,included,0,,
+2026 OS Jan-April (part 2)/Azl Dialog.rbxm,19,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 2026 OS Jan-April (part 2)/Ballthingdude.blend,197,included,,,
 2026 OS Jan-April (part 2)/Barogue Collection (Mar 29).rbxm,1400,included,0,,
 2026 OS Jan-April (part 2)/Baronthingy.rbxm,12,included,1,,
 2026 OS Jan-April (part 2)/BarrageSlashes.rbxm,40,included,1,,
-2026 OS Jan-April (part 2)/BeamTrails V2.rbxm,10,included,2,,
+2026 OS Jan-April (part 2)/BeamTrails V2.rbxm,6,CLEANED,2,,2 scripts emptied
 2026 OS Jan-April (part 2)/BloodPools-Update2 (1).rbxm,5,duplicate,0,,byte-identical to 2026 OS Jan-April (part 2)/BloodPools-Update2.rbxm
-2026 OS Jan-April (part 2)/BloodPools-Update2.rbxm,5,included,0,,
-2026 OS Jan-April (part 2)/BloodifyPlugin.rbxmx,54,included,0,,a Studio plugin (plugins get full Studio access; it only loadstrings its own settings script)
+2026 OS Jan-April (part 2)/BloodPools-Update2.rbxm,3,CLEANED,0,,4 scripts emptied
+2026 OS Jan-April (part 2)/BloodifyPlugin.rbxmx,54,EXCLUDED,0,,"a Studio plugin: only code, left out of the script-free edition"
 2026 OS Jan-April (part 2)/Blue floor.rbxm,15,included,1,,
-2026 OS Jan-April (part 2)/ByCriForBakasVxDs.rbxm,35,included,0,,
-2026 OS Jan-April (part 2)/CamShakeModule.rbxm,4,included,0,,
+2026 OS Jan-April (part 2)/ByCriForBakasVxDs.rbxm,35,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
+2026 OS Jan-April (part 2)/CamShakeModule.rbxm,4,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 2026 OS Jan-April (part 2)/Charge Up.rbxm,50,included,1,authored with VFX Forge attributes (30 instances),
 2026 OS Jan-April (part 2)/Coreano.blend,57056,included,,,
 2026 OS Jan-April (part 2)/Counteromgsocool.rbxm,120,included,0,,
@@ -212,64 +212,64 @@ path,size_kb,status,effects,forge,notes
 2026 OS Jan-April (part 2)/ExplosionPack.rbxm,31,included,4,,
 2026 OS Jan-April (part 2)/FLower.rbxm,10,included,1,,
 2026 OS Jan-April (part 2)/Fire explosion.rbxm,22,included,1,authored with VFX Forge attributes (70 instances),
-2026 OS Jan-April (part 2)/FrostOs.rbxm,118,included,1,,
+2026 OS Jan-April (part 2)/FrostOs.rbxm,118,CLEANED,1,,4 scripts emptied
 2026 OS Jan-April (part 2)/GoldTech.rbxm,23,included,0,,
 2026 OS Jan-April (part 2)/GoldenAtmosphere.rbxm,8,included,1,,
 2026 OS Jan-April (part 2)/GreatswordAnimPack(CREATION).rbxm,390,included,0,,renamed for Windows (original name: GreatswordAnimPack(CREATION?).rbxm)
 2026 OS Jan-April (part 2)/HyperText v2.0.6 (1).rbxm,49,duplicate,0,,byte-identical to 2026 OS Jan-April (part 2)/HyperText v2.0.6.rbxm
-2026 OS Jan-April (part 2)/HyperText v2.0.6.rbxm,49,included,0,,
+2026 OS Jan-April (part 2)/HyperText v2.0.6.rbxm,49,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 2026 OS Jan-April (part 2)/Ice.rbxm,20,included,1,,
 2026 OS Jan-April (part 2)/IceExplosion.rbxm,14,included,1,authored with VFX Forge attributes (12 instances),
-2026 OS Jan-April (part 2)/Input-Icons-5.rbxm,5,included,0,,
-2026 OS Jan-April (part 2)/JJS Domain Warn Module Giveaway.rbxm,77,included,0,,
+2026 OS Jan-April (part 2)/Input-Icons-5.rbxm,5,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
+2026 OS Jan-April (part 2)/JJS Domain Warn Module Giveaway.rbxm,74,CLEANED,0,,7 scripts emptied
 2026 OS Jan-April (part 2)/KINGAnims.rbxm,100,included,0,,
 2026 OS Jan-April (part 2)/Larp juliet.rbxm,25,included,4,,
 2026 OS Jan-April (part 2)/LightingPillar.rbxm,27,included,16,,
 2026 OS Jan-April (part 2)/M1st3k Black Flash open source.rbxm,48,included,0,,
 2026 OS Jan-April (part 2)/MinecraftSword.rbxm,10,included,1,,
-2026 OS Jan-April (part 2)/MintBlood.rbxm,12,included,1,,
-2026 OS Jan-April (part 2)/MoltenSlashes.rbxm,193,included,6,,
-2026 OS Jan-April (part 2)/Neon twig wing things by dull'.rbxm,45,included,0,,
+2026 OS Jan-April (part 2)/MintBlood.rbxm,5,CLEANED,1,,5 scripts emptied
+2026 OS Jan-April (part 2)/MoltenSlashes.rbxm,193,CLEANED,6,,1 script emptied
+2026 OS Jan-April (part 2)/Neon twig wing things by dull'.rbxm,39,CLEANED,0,,1 script emptied
 2026 OS Jan-April (part 2)/Oops.rbxm,53,included,0,,
 2026 OS Jan-April (part 2)/Orb.rbxm,16,included,1,,
-2026 OS Jan-April (part 2)/PacketPlus.rbxm,18,included,0,,PackageLink with AutoUpdate on (Studio may pull newer versions published by the package owner)
+2026 OS Jan-April (part 2)/PacketPlus.rbxm,18,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 2026 OS Jan-April (part 2)/Projectile Move.rbxm,439,included,1,authored with VFX Forge attributes (30 instances),
 2026 OS Jan-April (part 2)/Random Trees.rbxm,11,included,0,,
 2026 OS Jan-April (part 2)/RedSpearModel.rbxm,14,included,0,,
 2026 OS Jan-April (part 2)/RiggyChain.rbxm,10,included,0,,
-2026 OS Jan-April (part 2)/Ro-Volumetrics.rbxm,15,included,0,,
-2026 OS Jan-April (part 2)/SakuraFabukiTree.rbxm,139,included,1,,
+2026 OS Jan-April (part 2)/Ro-Volumetrics.rbxm,15,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
+2026 OS Jan-April (part 2)/SakuraFabukiTree.rbxm,139,CLEANED,1,,1 script emptied
 2026 OS Jan-April (part 2)/Sigma Toilet 2.0.rbxm,127,included,2,,
 2026 OS Jan-April (part 2)/Skull emoji.rbxm,7,included,0,,
-2026 OS Jan-April (part 2)/SlammerHammerOS.rbxm,164,included,1,ships VFX Forge runtime (VFX-DL licence: runtime use only),
+2026 OS Jan-April (part 2)/SlammerHammerOS.rbxm,86,CLEANED,1,authored for VFX Forge (its runtime was removed with the other scripts),24 scripts emptied
 2026 OS Jan-April (part 2)/StandIThinkOS.rbxm,124,included,1,,
 2026 OS Jan-April (part 2)/Sukuna Aura.rbxm,985,included,10,authored with VFX Forge attributes (51 instances),
-2026 OS Jan-April (part 2)/SwiftCast.rbxm,12,included,0,,
+2026 OS Jan-April (part 2)/SwiftCast.rbxm,12,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 2026 OS Jan-April (part 2)/The sun!.rbxm,9,included,1,,
 2026 OS Jan-April (part 2)/ThinIceBreaker.rbxm,37,included,1,,
 2026 OS Jan-April (part 2)/TodoPreto.blend,226567,included,,,
-2026 OS Jan-April (part 2)/ToolboxMeshes.rbxm,12279,CLEANED,1,,junk removed: 2 copies of the old Roblox chat script hidden inside GravityBallShockwave meshes
-2026 OS Jan-April (part 2)/Topbar.rbxm,2,included,0,,
+2026 OS Jan-April (part 2)/ToolboxMeshes.rbxm,12268,CLEANED,1,,2 scripts emptied; junk removed: 2 copies of the old Roblox chat script hidden inside GravityBallShockwave meshes
+2026 OS Jan-April (part 2)/Topbar.rbxm,2,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 2026 OS Jan-April (part 2)/VFXchara.rbxm,195,included,2,authored with VFX Forge attributes (73 instances),
 2026 OS Jan-April (part 2)/VoidStormClouds.rbxm,18,included,8,,
 2026 OS Jan-April (part 2)/WingsOS.rbxm,263,included,0,,
-2026 OS Jan-April (part 2)/WrathPumpHalloween.rbxm,81,included,11,,
+2026 OS Jan-April (part 2)/WrathPumpHalloween.rbxm,80,CLEANED,11,,11 scripts emptied
 2026 OS Jan-April (part 2)/WukongVFXOpenSource.rbxm,108,included,9,authored with VFX Forge attributes (350 instances),
 2026 OS Jan-April (part 2)/YujiJumpVFX.rbxm,46,included,1,,
 2026 OS Jan-April (part 2)/YujiThings.rbxm,27,included,2,authored with VFX Forge attributes (103 instances),
 2026 OS Jan-April (part 2)/ZoltraakSpellVFX.rbxm,24,included,6,authored with VFX Forge attributes (66 instances),
-2026 OS Jan-April (part 2)/[OS] Octree module.rbxm,15,included,0,,
-2026 OS Jan-April (part 2)/afdas.rbxm,10,included,1,,
+2026 OS Jan-April (part 2)/[OS] Octree module.rbxm,15,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
+2026 OS Jan-April (part 2)/afdas.rbxm,10,CLEANED,1,,1 script emptied
 2026 OS Jan-April (part 2)/ahhellnahbhhh.rbxm,42,included,6,authored with VFX Forge attributes (76 instances),
-2026 OS Jan-April (part 2)/angel aura.rbxm,270,included,1,,
-2026 OS Jan-April (part 2)/animated textures.rbxm,202,included,1,,
+2026 OS Jan-April (part 2)/angel aura.rbxm,270,CLEANED,1,,1 script emptied
+2026 OS Jan-April (part 2)/animated textures.rbxm,199,CLEANED,1,,11 scripts emptied
 2026 OS Jan-April (part 2)/armadurabranca.blend,3174,included,,,
 2026 OS Jan-April (part 2)/armadurapreta.blend,3253,included,,,
 2026 OS Jan-April (part 2)/aura yesaa.rbxm,14,included,1,,
 2026 OS Jan-April (part 2)/ball.rbxm,16,included,2,,
 2026 OS Jan-April (part 2)/blablabla9 (1).rbxm,2152,included,0,,
-2026 OS Jan-April (part 2)/charavfxhere.rbxm,149,included,2,authored with VFX Forge attributes (112 instances),
-2026 OS Jan-April (part 2)/chrono.rbxm,50,included,0,,
+2026 OS Jan-April (part 2)/charavfxhere.rbxm,149,CLEANED,2,authored with VFX Forge attributes (112 instances),1 script emptied
+2026 OS Jan-April (part 2)/chrono.rbxm,50,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 2026 OS Jan-April (part 2)/chudstar.rbxm,4,included,1,,
 2026 OS Jan-April (part 2)/clouds.rbxm,5,included,1,,
 2026 OS Jan-April (part 2)/coolosgoldblue.rbxm,107,included,1,authored with VFX Forge attributes (6 instances),
@@ -281,7 +281,7 @@ path,size_kb,status,effects,forge,notes
 2026 OS Jan-April (part 2)/flameos.rbxm,15,included,1,authored with VFX Forge attributes (1 instances),
 2026 OS Jan-April (part 2)/galoaxy!!!.rbxm,15,included,1,,
 2026 OS Jan-April (part 2)/gender divergent fist!!.rbxm,16,included,1,authored with VFX Forge attributes (23 instances),
-2026 OS Jan-April (part 2)/glassComboOS.rbxm,197,included,5,,
+2026 OS Jan-April (part 2)/glassComboOS.rbxm,195,CLEANED,5,,2 scripts emptied
 2026 OS Jan-April (part 2)/hakariOSby mmy.rbxm,45,included,6,authored with VFX Forge attributes (26 instances),
 2026 OS Jan-April (part 2)/hudd.rbxm,20,included,0,,
 2026 OS Jan-April (part 2)/i.rbxm,159,included,0,,
@@ -297,10 +297,10 @@ path,size_kb,status,effects,forge,notes
 2026 OS Jan-April (part 2)/mask.rbxm,1,included,0,,
 2026 OS Jan-April (part 2)/moonlightgreatsword.rbxm,7,included,0,,
 2026 OS Jan-April (part 2)/moonlightgreatswordos.rbxm,8,included,0,,
-2026 OS Jan-April (part 2)/my first build.rbxm,123,included,0,,
+2026 OS Jan-April (part 2)/my first build.rbxm,122,CLEANED,0,,21 scripts emptied
 2026 OS Jan-April (part 2)/nuke.rbxm,8,included,1,,
 2026 OS Jan-April (part 2)/os.rbxm,79,included,1,,
-2026 OS Jan-April (part 2)/purple.rbxm,25,included,1,authored with VFX Forge attributes (7 instances),
+2026 OS Jan-April (part 2)/purple.rbxm,20,CLEANED,1,authored with VFX Forge attributes (7 instances),3 scripts emptied
 2026 OS Jan-April (part 2)/random orb.rbxm,6,included,1,,
 2026 OS Jan-April (part 2)/randomahhkick.blend,8653,included,,,
 2026 OS Jan-April (part 2)/skills.rbxm,124,included,0,,
@@ -314,52 +314,52 @@ path,size_kb,status,effects,forge,notes
 2026 OS Mar-April/1ss_island.rbxl,243,included,1,,
 2026 OS Mar-April/2nd map.rbxl,1530,included,1,,
 2026 OS Mar-April/3nd zelda map.rbxl,768,included,4,,
-2026 OS Mar-April/ArtemisArrowRainOS (2).rbxl,334,included,6,ships VFX Forge runtime (VFX-DL licence: runtime use only),
+2026 OS Mar-April/ArtemisArrowRainOS (2).rbxl,157,CLEANED,6,authored for VFX Forge (its runtime was removed with the other scripts),"150 scripts emptied, 8 code snippets in text values emptied"
 2026 OS Mar-April/BANGBANGBANG.rbxl,121,included,0,,
-2026 OS Mar-April/CidIAmAtomic.rbxl,228,included,5,,
-2026 OS Mar-April/Collab (1).rbxl,555,included,1,authored with VFX Forge attributes (85 instances),
-2026 OS Mar-April/DoomSlayer.rbxl,315,included,6,,
-2026 OS Mar-April/Elysium Baseplate.rbxl,282,included,0,,
-2026 OS Mar-April/Factory.rbxl,161,included,0,,
+2026 OS Mar-April/CidIAmAtomic.rbxl,228,CLEANED,5,,"57 scripts emptied, web requests or package auto-update switched off"
+2026 OS Mar-April/Collab (1).rbxl,559,CLEANED,1,authored with VFX Forge attributes (85 instances),"10 scripts emptied, 18 code snippets in text values emptied"
+2026 OS Mar-April/DoomSlayer.rbxl,304,CLEANED,6,,"11 scripts emptied, 12 code snippets in text values emptied, web requests or package auto-update switched off"
+2026 OS Mar-April/Elysium Baseplate.rbxl,105,CLEANED,0,,109 scripts emptied
+2026 OS Mar-April/Factory.rbxl,161,CLEANED,0,,20 scripts emptied
 2026 OS Mar-April/Forest of Seasons by Sinister unfinished.rbxl,164,included,1,,
 2026 OS Mar-April/Light sacred jewel.rbxl,88,included,13,authored with VFX Forge attributes (514 instances),
 2026 OS Mar-April/MapBy7amm (1).rbxl,731,included,1,,
 2026 OS Mar-April/Mountains lol.rbxl,115,included,2,,
-2026 OS Mar-April/Ocean-Simulation.rbxl,175,included,0,,
-2026 OS Mar-April/Plasma.rbxl,535,included,1,ships VFX Forge runtime (VFX-DL licence: runtime use only),
-2026 OS Mar-April/Purple.rbxl,327,included,1,authored with VFX Forge attributes (140 instances),
-2026 OS Mar-April/Rich-Subtitles.rbxl,99,included,0,,
+2026 OS Mar-April/Ocean-Simulation.rbxl,147,CLEANED,0,,17 scripts emptied
+2026 OS Mar-April/Plasma.rbxl,451,CLEANED,1,authored for VFX Forge (its runtime was removed with the other scripts),"25 scripts emptied, 5 code snippets in text values emptied"
+2026 OS Mar-April/Purple.rbxl,327,CLEANED,1,authored with VFX Forge attributes (140 instances),4 code snippets in text values emptied
+2026 OS Mar-April/Rich-Subtitles.rbxl,90,CLEANED,0,,6 scripts emptied
 2026 OS Mar-April/Ruins Map.rbxl,417,included,2,,
-2026 OS Mar-April/SINISTER showcase map.rbxl,1147,included,1,,
+2026 OS Mar-April/SINISTER showcase map.rbxl,1147,CLEANED,1,,8 scripts emptied
 2026 OS Mar-April/STARCORE MAIN.rbxl,26556,EXCLUDED,4131,authored with VFX Forge attributes (10765 instances),ripped from a live game with an exploit SaveInstance tool + decompiler (not open source)
-2026 OS Mar-April/SacredSwords.rbxl,107,included,5,authored with VFX Forge attributes (46 instances),
-2026 OS Mar-April/Sev's ZV submission OS.rbxl,191,included,1,,
+2026 OS Mar-April/SacredSwords.rbxl,104,CLEANED,5,authored with VFX Forge attributes (46 instances),"6 scripts emptied, web requests or package auto-update switched off"
+2026 OS Mar-April/Sev's ZV submission OS.rbxl,162,CLEANED,1,,"10 scripts emptied, web requests or package auto-update switched off"
 2026 OS Mar-April/Three-way Domain vfx by Phantom.rbxl,113,included,13,,
-2026 OS Mar-April/Voidflare.rbxl,423,included,14,,
-2026 OS Mar-April/Voidstrike.rbxl,404,included,10,,
-2026 OS Mar-April/Wukong.rbxl,420,included,2,ships VFX Forge runtime (VFX-DL licence: runtime use only),
-2026 OS Mar-April/WukongSpinRushVFXos.rbxl,871,included,9,authored with VFX Forge attributes (179 instances),
-2026 OS Mar-April/another temple BG map.rbxl,418,included,0,,
-2026 OS Mar-April/aquatic.rbxl,159,included,1,,
+2026 OS Mar-April/Voidflare.rbxl,261,CLEANED,14,,"151 scripts emptied, web requests or package auto-update switched off"
+2026 OS Mar-April/Voidstrike.rbxl,241,CLEANED,10,,"151 scripts emptied, web requests or package auto-update switched off"
+2026 OS Mar-April/Wukong.rbxl,331,CLEANED,2,authored for VFX Forge (its runtime was removed with the other scripts),"28 scripts emptied, 7 code snippets in text values emptied"
+2026 OS Mar-April/WukongSpinRushVFXos.rbxl,871,CLEANED,9,authored with VFX Forge attributes (179 instances),9 code snippets in text values emptied
+2026 OS Mar-April/another temple BG map.rbxl,413,CLEANED,0,,1 script emptied
+2026 OS Mar-April/aquatic.rbxl,159,CLEANED,1,,2 scripts emptied
 2026 OS Mar-April/bridge thing.rbxl,113,included,0,,
-2026 OS Mar-April/claw combo (6).rbxl,545,included,1,,
+2026 OS Mar-April/claw combo (6).rbxl,565,CLEANED,1,,"2 scripts emptied, 635 code snippets in text values emptied"
 2026 OS Mar-April/collab1.rbxl,491,included,0,,
-2026 OS Mar-April/domainnnnn.rbxl,109,included,1,,
-2026 OS Mar-April/excalibur morgan stuff.rbxl,173,included,5,,
-2026 OS Mar-April/hellish room.rbxl,261,included,3,,
-2026 OS Mar-April/kickbarrage.rbxl,430,included,0,ships VFX Forge runtime (VFX-DL licence: runtime use only),
-2026 OS Mar-April/menumovement.rbxl,626,included,2,ships VFX Forge runtime (VFX-DL licence: runtime use only),
-2026 OS Mar-April/neverstreSS.rbxl,80,included,0,,
-2026 OS Mar-April/polething.rbxl,543,included,1,authored with VFX Forge attributes (45 instances),
-2026 OS Mar-April/tatsumakirip.rbxl,140,included,6,,
-2026 OS Mar-April/temple thning.rbxl,583,included,0,,
-2026 OS Mar-April/wallcomboos (1).rbxl,221,included,10,,
-2026 OS Mar-April/zeninmassacre.rbxl,398,included,2,authored with VFX Forge attributes (80 instances),
-Older OS (2025 and older)/November 2023/ANINE FX.rbxl,5041,CLEANED,83,,"backdoor neutralised: hidden Script ""Fix"" (Workspace/Model/R15/LowerTorso/RightHipRigAttachment/OriginalPosition) that required two remote modules"
-Older OS (2025 and older)/November 2023/CraterEffects-Kyrushui.rbxm,51,included,0,,
+2026 OS Mar-April/domainnnnn.rbxl,103,CLEANED,1,,3 scripts emptied
+2026 OS Mar-April/excalibur morgan stuff.rbxl,167,CLEANED,5,,1 script emptied
+2026 OS Mar-April/hellish room.rbxl,256,CLEANED,3,,1 script emptied
+2026 OS Mar-April/kickbarrage.rbxl,218,CLEANED,0,authored for VFX Forge (its runtime was removed with the other scripts),65 scripts emptied
+2026 OS Mar-April/menumovement.rbxl,385,CLEANED,2,authored for VFX Forge (its runtime was removed with the other scripts),"186 scripts emptied, web requests or package auto-update switched off"
+2026 OS Mar-April/neverstreSS.rbxl,78,CLEANED,0,,"1 script emptied, web requests or package auto-update switched off"
+2026 OS Mar-April/polething.rbxl,543,CLEANED,1,authored with VFX Forge attributes (45 instances),6 code snippets in text values emptied
+2026 OS Mar-April/tatsumakirip.rbxl,137,CLEANED,6,,"11 scripts emptied, 1 code snippet in text values emptied"
+2026 OS Mar-April/temple thning.rbxl,468,CLEANED,0,,34 scripts emptied
+2026 OS Mar-April/wallcomboos (1).rbxl,237,CLEANED,10,,12 code snippets in text values emptied
+2026 OS Mar-April/zeninmassacre.rbxl,390,CLEANED,2,authored with VFX Forge attributes (80 instances),"5 scripts emptied, 13 code snippets in text values emptied"
+Older OS (2025 and older)/November 2023/ANINE FX.rbxl,5037,CLEANED,83,,"17 scripts emptied; backdoor neutralised: hidden Script ""Fix"" (Workspace/Model/R15/LowerTorso/RightHipRigAttachment/OriginalPosition) that required two remote modules"
+Older OS (2025 and older)/November 2023/CraterEffects-Kyrushui.rbxm,51,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 Older OS (2025 and older)/November 2023/Crator_1_Luckk.rbxm,6,included,0,,
 Older OS (2025 and older)/November 2023/Crator_2_Luckk.rbxm,5,included,0,,
-Older OS (2025 and older)/November 2023/Cursor Follow.rbxl,67,included,1,,
+Older OS (2025 and older)/November 2023/Cursor Follow.rbxl,63,CLEANED,1,,5 scripts emptied
 Older OS (2025 and older)/November 2023/Domain-OpenSource.rbxl,186,duplicate,0,,byte-identical to 190 OS (Oct 2024-Mar 2026)/Domain-OpenSource.rbxl
 Older OS (2025 and older)/November 2023/Domain.rbxm,9,included,1,,
 Older OS (2025 and older)/November 2023/Futuristic_Spawn.rbxm,53,included,1,,
@@ -367,20 +367,20 @@ Older OS (2025 and older)/November 2023/Holographic_Spawn.rbxm,14,duplicate,0,,b
 Older OS (2025 and older)/November 2023/LovliciousFlipbookPack.rbxm,8,included,1,,
 Older OS (2025 and older)/November 2023/Mesh_vfx_1.rbxm,25,included,0,,
 Older OS (2025 and older)/November 2023/Nova_Sword.rbxm,5,included,1,,
-Older OS (2025 and older)/November 2023/OS-Dragon-Test.rbxl,95,included,0,,
-Older OS (2025 and older)/November 2023/OpenSourceCombat-goated.rbxl,533,included,4,,
+Older OS (2025 and older)/November 2023/OS-Dragon-Test.rbxl,92,CLEANED,0,,1 script emptied
+Older OS (2025 and older)/November 2023/OpenSourceCombat-goated.rbxl,506,CLEANED,4,,"41 scripts emptied, web requests or package auto-update switched off"
 Older OS (2025 and older)/November 2023/Prism_Beam.rbxm,8,included,1,,
 Older OS (2025 and older)/November 2023/Projectile Beam.rbxl,56,included,3,,
-Older OS (2025 and older)/November 2023/Replica_Clone_FlashStep.rbxm,10,included,1,,
+Older OS (2025 and older)/November 2023/Replica_Clone_FlashStep.rbxm,8,CLEANED,1,,2 scripts emptied
 Older OS (2025 and older)/November 2023/Sad_iogurts_pixel_weapon_OS_pack.rbxm,143,included,0,,
-Older OS (2025 and older)/November 2023/StarProjectile.rbxm,19,included,1,,
-Older OS (2025 and older)/November 2023/VFX__trash_fireball_1_month_and_1_week_progression.rbxl,225,CLEANED,64,,"plugin-virus markers neutralised: 3 hidden Scripts (Fix, LoadCharacter, Welding) running _G.AC = getfenv()"
-Older OS (2025 and older)/November 2023/WindController.rbxm,13,included,0,,
-Older OS (2025 and older)/November 2023/amine vfx 2.rbxl,3249,included,113,,
+Older OS (2025 and older)/November 2023/StarProjectile.rbxm,10,CLEANED,1,,8 scripts emptied
+Older OS (2025 and older)/November 2023/VFX__trash_fireball_1_month_and_1_week_progression.rbxl,211,CLEANED,64,,"17 scripts emptied, web requests or package auto-update switched off; plugin-virus markers neutralised: 3 hidden Scripts (Fix, LoadCharacter, Welding) running _G.AC = getfenv()"
+Older OS (2025 and older)/November 2023/WindController.rbxm,13,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
+Older OS (2025 and older)/November 2023/amine vfx 2.rbxl,3249,CLEANED,113,,30 scripts emptied
 Older OS (2025 and older)/November 2023/angelic spawn.rbxm,7,included,1,,
 Older OS (2025 and older)/November 2023/another_wider_crator_luckk.rbxm,5,included,0,,
 Older OS (2025 and older)/November 2023/charge in.rbxm,4,included,1,,
-Older OS (2025 and older)/November 2023/constellation no work.rbxm,11,included,0,,
+Older OS (2025 and older)/November 2023/constellation no work.rbxm,11,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 Older OS (2025 and older)/November 2023/crator.rbxm,4,included,0,,
 Older OS (2025 and older)/November 2023/errything.rbxm,706,included,8,,
 Older OS (2025 and older)/November 2023/glass or something.rbxm,6,included,1,,
@@ -389,13 +389,13 @@ Older OS (2025 and older)/November 2023/gojoDomainExpansion.mp3,332,EXCLUDED,,,a
 Older OS (2025 and older)/November 2023/greeeeeenorb.rbxm,5,included,1,,
 Older OS (2025 and older)/November 2023/last_everything.rbxm,90,included,5,,
 Older OS (2025 and older)/November 2023/lastlastok.rbxm,17,included,1,,
-Older OS (2025 and older)/November 2023/mesh slash.rbxl,50,included,1,,
+Older OS (2025 and older)/November 2023/mesh slash.rbxl,48,CLEANED,1,,2 scripts emptied
 Older OS (2025 and older)/November 2023/mid_beast_crazy_cutting.rbxm,8,included,1,,
 Older OS (2025 and older)/November 2023/more_errything.rbxm,406,included,3,,
-Older OS (2025 and older)/November 2023/oldstuff doesnt work well.rbxl,2184,included,26,,
-Older OS (2025 and older)/November 2023/some back normal combat stuff.rbxl,283,included,5,,"contains HD Admin: its loader runs require(3239236979) (the official HD Admin module, remote code that updates itself)"
+Older OS (2025 and older)/November 2023/oldstuff doesnt work well.rbxl,1952,CLEANED,26,,178 scripts emptied
+Older OS (2025 and older)/November 2023/some back normal combat stuff.rbxl,168,CLEANED,5,,86 scripts emptied; HD Admin loader removed
 Older OS (2025 and older)/November 2023/steal flipbooks.rbxm,7,included,1,,
-Older OS (2025 and older)/November 2023/timestop slashes.rbxl,62,included,2,,
+Older OS (2025 and older)/November 2023/timestop slashes.rbxl,62,CLEANED,2,,1 script emptied
 Older OS (2025 and older)/November 2023/wind_cutter.rbxm,6,included,1,,
 Older OS (2025 and older)/November 2023/zetvfxpack.rbxm,8,included,1,,
 Older OS (2025 and older)/November 2023/StylizedSmoke/StylizedMesh_Singular.obj,9,included,,,
@@ -492,69 +492,69 @@ Older OS (2025 and older)/Oct 2024 - Jan 2025/AXE axe axe hit axe by dulllllllll
 Older OS (2025 and older)/Oct 2024 - Jan 2025/AllHakiStages.rbxm,199,included,0,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Almighty Push.rbxm,6,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Artorias GS m1.rbxm,106,included,0,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/BE FEX XAPISJNDIN!!!.rbxm,25,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/BE FEX XAPISJNDIN!!!.rbxm,24,CLEANED,1,,1 script emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Beam Claw.rbxm,5,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Beam Claws.rbxm,5,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/BeamEffectVFX.rbxm,6,included,1,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/Chromatic_s Spinners.rbxm,71,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/Chromatic_s Spinners.rbxm,70,CLEANED,1,,2 scripts emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/ClashingVfx.rbxm,7,included,1,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/Config Showcase Aura.rbxm,25,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/Config Showcase Aura.rbxm,19,CLEANED,1,,1 script emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/CoolOrb (2).rbxm,3,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/CursedFx.rbxm,17,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Demon Sword (Goldx made this).rbxm,45,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Dropitlikeitshot.rbxm,28,included,5,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Explosion Practice @Tosic.rbxm,9,included,1,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/FireBall OpenSource.rbxm,46,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/FireBall OpenSource.rbxm,21,CLEANED,1,,13 scripts emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Fireboom.rbxm,31,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Flame Arrow.rbxm,53,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/FlameFloor.rbxm,6,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Floor V2 [ more optimized ].rbxm,5,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Fog idc.rbxm,6,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Glacier Dance.rbxm,248,included,1,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/Hollow_Purple.rbxl,44,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/Hollow_Purple.rbxl,44,CLEANED,1,,web requests or package auto-update switched off
 Older OS (2025 and older)/Oct 2024 - Jan 2025/IAMATOMIC.rbxm,9,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Icemetor.rbxm,24,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Lightning.rbxm,6,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Magic Bullet Maybe.rbxm,9,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/MidLightingPowerUpThingy.rbxm,10,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/MugetsuIchigo.rbxm,20,included,1,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/MysticSlashOs.rbxl,153,included,23,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/MysticSlashOs.rbxl,86,CLEANED,23,,11 scripts emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Os floor.rbxm,7,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/OsTornado.rbxm,12,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/PortalOpenSource.rbxm,8,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Pumpkin dude.rbxm,66,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Purple Sword Aura.rbxm,10,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Raigo.rbxl,54,included,1,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/RedThingyMan.rbxm,26,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/RedThingyMan.rbxm,20,CLEANED,1,,1 script emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/RegretFloorAGAIN.rbxm,7,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Regret_s Os floor.rbxm,14,included,1,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/RhoAiasVFX.rbxm,30,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/RhoAiasVFX.rbxm,24,CLEANED,1,,4 scripts emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Roblox Disconnect Prompt.rbxm,12,included,0,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Rush Move.rbxm,13,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/SSJ ROSE AURA.rbxm,14,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/SWEb.rbxm,46,included,1,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/ShurikenThingy.rbxm,8,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/ShurikenThingy.rbxm,8,CLEANED,1,,1 script emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Skyrim Healing.rbxm,6,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/SlashPack.rbxm,9,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/SlashYoru.rbxm,11,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/SolarBladeOfTheSunAura.rbxm,100,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Star or Constellation Trail Effect.rbxm,15,duplicate,0,,byte-identical to 190 OS (Oct 2024-Mar 2026)/Star or Constellation Trail Effect.rbxm
-Older OS (2025 and older)/Oct 2024 - Jan 2025/Star.rbxm,7,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/Star.rbxm,7,CLEANED,1,,1 script emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/SwordHit.rbxm,10,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Tornado Yin Yang! - chatitslilcam on discord.rbxm,9,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/TornadoOs(szl).rbxm,11,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/TornadoOs.rbxm,10,included,1,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/VFX.rbxl,37,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/VFX.rbxl,37,CLEANED,1,,2 scripts emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Vortexes.rbxm,13,included,6,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/WalkingNRunning.rbxm,9,included,0,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/Yin Yang Overdrive - chatitslilcam on discord.rbxm,11,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/air vent.rbxm,5,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/asfile.rbxm,52,EXCLUDED,0,,ripped from a live game with an exploit SaveInstance tool + decompiler (not open source)
-Older OS (2025 and older)/Oct 2024 - Jan 2025/bc flat speed.rbxm,6,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/bc flat speed.rbxm,6,CLEANED,1,,1 script emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/blackholeflipbooks.rbxm,8,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/blue thing.rbxm,7,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/bow thngiemajig.rbxm,33,included,1,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/color slash.rbxl,98,included,2,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/color slash.rbxl,91,CLEANED,2,,2 scripts emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/doesntwork slash.rbxl,106,included,4,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/ereee.rbxm,21,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/explosionpractice.rbxm,8,included,1,,
@@ -562,38 +562,38 @@ Older OS (2025 and older)/Oct 2024 - Jan 2025/fog for map.rbxm,7,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/gogeta.rbxm,22,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/ice hot.rbxm,31,duplicate,0,,byte-identical to 2026 OS Jan-April (part 2)/ice hot.rbxm
 Older OS (2025 and older)/Oct 2024 - Jan 2025/meshthing.rbxm,8,included,0,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/nebulaundone aura.rbxm,21,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/nebulaundone aura.rbxm,21,CLEANED,1,,2 scripts emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/nnoonooooo.rbxm,8,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/nqtices os orb.rbxm,7,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/parryig.rbxm,9,included,1,,
 Older OS (2025 and older)/Oct 2024 - Jan 2025/punchhhjaaa.rbxm,22,included,0,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/soul punisher + blue transformation (1).rbxl,490,included,128,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/star impact.rbxl,95,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/soul punisher + blue transformation (1).rbxl,343,CLEANED,128,,48 scripts emptied
+Older OS (2025 and older)/Oct 2024 - Jan 2025/star impact.rbxl,90,CLEANED,1,,2 scripts emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/summon os (ca co).rbxm,29,included,5,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/tengen_thing.rbxm,26,included,1,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/tengen_thing.rbxm,20,CLEANED,1,,1 script emptied
 Older OS (2025 and older)/Oct 2024 - Jan 2025/xcrossslash.rbxm,12,included,1,,
-Older OS (2025 and older)/Oct 2024 - Jan 2025/yinandchang.rbxl,1491,included,15,,
-Older OS (2025 and older)/Other VFX (Aug 2023)/BubbleModule.rbxm,42,included,0,,
+Older OS (2025 and older)/Oct 2024 - Jan 2025/yinandchang.rbxl,1345,CLEANED,15,,"131 scripts emptied, web requests or package auto-update switched off"
+Older OS (2025 and older)/Other VFX (Aug 2023)/BubbleModule.rbxm,42,EXCLUDED,0,,"only code (a module or script system, no effect in it): left out of the script-free edition"
 Older OS (2025 and older)/Other VFX (Aug 2023)/MeteorOpenSource.rbxm,9,included,1,,
 Older OS (2025 and older)/Other VFX (Aug 2023)/MochiLighting.rbxm,3,included,0,,
-Older OS (2025 and older)/Other VFX (Aug 2023)/Particle_Pack.rbxm,197,included,1,,
+Older OS (2025 and older)/Other VFX (Aug 2023)/Particle_Pack.rbxm,197,CLEANED,1,,4 scripts emptied
 Older OS (2025 and older)/Other VFX (Aug 2023)/RAYS.rbxm,30,included,2,,
 Older OS (2025 and older)/Other VFX (Aug 2023)/mochibarrage.rbxm,7,included,1,,
 Older OS (2025 and older)/important (cool) rbx (Nov 2023)/COOL AF DRAGON.rbxl,95,duplicate,3,,byte-identical to Older OS (2025 and older)/November 2023/OS-Dragon-Test.rbxl
-Older OS (2025 and older)/important (cool) rbx (Nov 2023)/CloningHighlight.rbxl,62,included,0,,
+Older OS (2025 and older)/important (cool) rbx (Nov 2023)/CloningHighlight.rbxl,56,CLEANED,0,,4 scripts emptied
 Older OS (2025 and older)/important (cool) rbx (Nov 2023)/Crackfloor-01.rbxm,450,included,0,,
 Older OS (2025 and older)/important (cool) rbx (Nov 2023)/GenshinSwords.rbxm,298,included,1,,
-Older OS (2025 and older)/important (cool) rbx (Nov 2023)/Goro_-_Thunder_Wrath_Skill.rbxl,285,included,6,,
-Older OS (2025 and older)/important (cool) rbx (Nov 2023)/Lightning Spear and stuff.rbxl,807,included,13,,
-Older OS (2025 and older)/important (cool) rbx (Nov 2023)/NEW_SKILL_Mochi_-_Update_4_-_Arklight_Studio.rbxl,644,included,3,,
+Older OS (2025 and older)/important (cool) rbx (Nov 2023)/Goro_-_Thunder_Wrath_Skill.rbxl,170,CLEANED,6,,"78 scripts emptied, web requests or package auto-update switched off"
+Older OS (2025 and older)/important (cool) rbx (Nov 2023)/Lightning Spear and stuff.rbxl,505,CLEANED,13,,113 scripts emptied
+Older OS (2025 and older)/important (cool) rbx (Nov 2023)/NEW_SKILL_Mochi_-_Update_4_-_Arklight_Studio.rbxl,536,CLEANED,3,,"64 scripts emptied, web requests or package auto-update switched off"
 Older OS (2025 and older)/important (cool) rbx (Nov 2023)/OpenSourceCreditsToPihhZ.rbxm,56,included,1,,
-Older OS (2025 and older)/important (cool) rbx (Nov 2023)/Paw_Shot_-_Arklight_Studio_-_Version_1.1.rbxl,337,included,3,,
-Older OS (2025 and older)/important (cool) rbx (Nov 2023)/Pyronado.rbxl,130,included,2,,
-Older OS (2025 and older)/important (cool) rbx (Nov 2023)/SolidOrange_DemoFile.rbxl,169,included,2,,
-Older OS (2025 and older)/important (cool) rbx (Nov 2023)/Testing_ServerNote_in_desc.rbxl,3352,included,88,,
+Older OS (2025 and older)/important (cool) rbx (Nov 2023)/Paw_Shot_-_Arklight_Studio_-_Version_1.1.rbxl,226,CLEANED,3,,101 scripts emptied
+Older OS (2025 and older)/important (cool) rbx (Nov 2023)/Pyronado.rbxl,106,CLEANED,2,,20 scripts emptied
+Older OS (2025 and older)/important (cool) rbx (Nov 2023)/SolidOrange_DemoFile.rbxl,134,CLEANED,2,,32 scripts emptied
+Older OS (2025 and older)/important (cool) rbx (Nov 2023)/Testing_ServerNote_in_desc.rbxl,2770,CLEANED,88,,"2060 scripts emptied, web requests or package auto-update switched off"
 Older OS (2025 and older)/important (cool) rbx (Nov 2023)/Water Baseplater.rbxl,39,included,2,,
-Older OS (2025 and older)/important (cool) rbx (Nov 2023)/WindBreathing.rbxl,587,included,3,,
-Older OS (2025 and older)/important (cool) rbx (Nov 2023)/bezier fire arrows.rbxl,101,included,2,,
-Older OS (2025 and older)/important (cool) rbx (Nov 2023)/glass shockwaves.rbxl,88,included,0,,
-Older OS (2025 and older)/important (cool) rbx (Nov 2023)/lightningstrike b.rbxl,86,included,2,,
-Older OS (2025 and older)/important (cool) rbx (Nov 2023)/nanami_slash.rbxl,213,included,5,,
+Older OS (2025 and older)/important (cool) rbx (Nov 2023)/WindBreathing.rbxl,568,CLEANED,3,,14 scripts emptied
+Older OS (2025 and older)/important (cool) rbx (Nov 2023)/bezier fire arrows.rbxl,78,CLEANED,2,,11 scripts emptied
+Older OS (2025 and older)/important (cool) rbx (Nov 2023)/glass shockwaves.rbxl,87,CLEANED,0,,2 scripts emptied
+Older OS (2025 and older)/important (cool) rbx (Nov 2023)/lightningstrike b.rbxl,67,CLEANED,2,,18 scripts emptied
+Older OS (2025 and older)/important (cool) rbx (Nov 2023)/nanami_slash.rbxl,169,CLEANED,5,,"39 scripts emptied, web requests or package auto-update switched off"

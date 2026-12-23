@@ -11,7 +11,7 @@ by frame.
 | **Gallery** | real effects frozen at t = 0.03, 0.1, 0.2 ... s ([`gallery/effects/`](gallery/effects/)) and the most-shared textures ([`gallery/textures/`](gallery/textures/)) |
 | **Kit** | an effect clock with an exact freeze and a posable dummy, a texture generator, a texture shortlist, a reference-vs-yours comparison ([`kit/`](kit/)) |
 | **Skills** | `vfx` (router), `vfx-make` (START.md), `vfx-replicate` (experimental: copy a given reference, compare loop), `vfx-find` (compose.py search), `vfx-feedback`, `vfx-study-pack` (safe pack study) |
-| **Pack** | the cleaned open-source pack itself: [release download](https://github.com/Frxctured/roblox-vfxmith/releases/tag/pack-v1) (~580 files, ~410 MB, optional), contents in [`PACK.md`](PACK.md), safety in [`SECURITY.md`](SECURITY.md). Agents fetch it with `kit/scripts/get_pack.py` and cut any card's effect into Studio with `rbxcut.py --id <id> --studio` |
+| **Pack** | the open-source pack itself, with every script removed: [release download](https://github.com/Frxctured/roblox-vfxmith/releases/tag/pack-v1) (550 files, ~400 MB, optional), contents in [`PACK.md`](PACK.md), safety in [`SECURITY.md`](SECURITY.md). Agents fetch it with `kit/scripts/get_pack.py` and cut any card's effect into Studio with `rbxcut.py --id <id> --studio` |
 
 ## vfxmith 1.0.0-alpha8 (lab test build)
 **Replicate mode is marked experimental.** Fair tests (alpha6-alpha8, built from recordings only) never matched the
