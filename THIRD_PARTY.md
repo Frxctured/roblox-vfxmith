@@ -19,21 +19,22 @@ Files that were clearly **not** shared by their owners were left out: 5 files sa
 from a commercial anime. See `PACK.md`.
 
 ## VFX Forge (zilibobi)
-Six pack files ship the **VFX Forge emit module** (`EmitModule`), licensed under the **VFX Forge Developer License
-(VFX-DL) 1.0** (full text in `LICENSES/VFX-DL.txt` and inside each copy of the module). In short:
+Since 2026-12-23 the pack holds **no VFX Forge code**. In the first edition six files shipped the **VFX Forge emit module**
+(`EmitModule`), licensed under the **VFX Forge Developer License (VFX-DL) 1.0** (full text in `LICENSES/VFX-DL.txt` and
+inside each copy of the module). If you still use one of those copies, in short:
 - you may use it in Roblox games (also commercially) and share it with other developers, keeping the licence;
 - you may **not** load it in a Studio plugin, editor extension, command-line tool or test harness;
 - derivatives must use the same licence.
 
-These files are marked "ships VFX Forge runtime" in `PACK.md`. Another 41 files only *use* VFX Forge's attribute format
-(effects authored with the plugin); they need the emit module, or a compatible player, to animate, and they carry no
-Forge code. This project does **not** contain or load any VFX Forge code: `VFXLibPlayer.luau` replays the attribute
+`PACK.md` lists those six files, and the 41 others that *use* VFX Forge's attribute format (effects authored with the
+plugin). All of them need the emit module, or a compatible player, to animate.
+This project does **not** contain or load any VFX Forge code: `VFXLibPlayer.luau` replays the attribute
 format with its own implementation, written from the behaviour described in
 `knowledge/os-conventions.md`.
 
 ## Libraries inside pack files
-Some pack files include community libraries with their own licences (e.g. HD Admin, TopbarPlus, HyperText, Chrono,
-PacketPlus, Rich-Subtitles, an Octree module, CamShake modules). Check each library's own terms before shipping it.
+The first edition also held community script libraries (HD Admin, TopbarPlus, HyperText, Chrono, PacketPlus and others).
+They were removed with the other scripts; get them from their authors.
 
 ## Roblox asset ids
 Effects, the findings and the texture vocabulary reference Roblox asset ids (textures, meshes, sounds) uploaded by
