@@ -1,0 +1,619 @@
+{
+  "title": "vfxmith",
+  "color": "#7a2cf5",
+  "icon": "icon.png",
+  "tagline": "Describe a Roblox effect and Claude builds it in Studio, then keeps reworking it until it looks right.",
+  "summary": "Describe a Roblox effect in one line. Claude builds it in Studio, looks at the result and keeps reworking it until it looks right.",
+  "clip": {
+    "video": "v1grid.mp4",
+    "poster": "v1grid.jpg",
+    "alt": "Four effects made by vfxmith 1.0: a purple power-up, a thrown plasma disc, a steam geyser and a ring of blooming flowers",
+    "caption": "All four were made from a one-line request."
+  },
+  "start": "Run these in Claude Code, then ask for an effect or type `/vfx`.",
+  "sections": [
+    {
+      "type": "steps",
+      "id": "how",
+      "nav": "How it works",
+      "title": "How it works",
+      "items": [
+        {
+          "title": "Ask",
+          "text": "\"A steam geyser that erupts from a vent\" is enough."
+        },
+        {
+          "title": "Claude builds and reworks",
+          "text": "It freezes the effect at different moments, looks at them and fixes what reads wrong."
+        },
+        {
+          "title": "Say what to change",
+          "text": "Claude keeps going from your feedback."
+        }
+      ],
+      "note": "Needs the Roblox Studio MCP server."
+    },
+    {
+      "type": "clips",
+      "id": "results",
+      "title": "More examples",
+      "intro": "Made with an earlier version, recorded in Studio.",
+      "items": [
+        {
+          "title": "Shield bubble",
+          "video": "shield.mp4",
+          "poster": "shield.jpg",
+          "alt": "Shield bubble effect",
+          "text": "A glassy dome that shatters into shards."
+        },
+        {
+          "title": "Ember fist",
+          "video": "ember.mp4",
+          "poster": "ember.jpg",
+          "alt": "Ember fist effect",
+          "text": "A fire punch with a charge, a hit flash and trailing embers."
+        }
+      ],
+      "color": true
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "title": "Reference gallery",
+      "intro": "Open-source effects that Claude can study. Select one to see it frame by frame.",
+      "items": [
+        {
+          "title": "excalibur morgan stuff · BigExplosion",
+          "group": "Explosion",
+          "image": "../gallery/effects/explosion/f9ef4f62abcb.jpg",
+          "thumb": "thumbs/f9ef4f62abcb.jpg",
+          "caption": "**excalibur morgan stuff · BigExplosion**, from 2026 OS Mar-April/excalibur morgan stuff.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/explosion/f9ef4f62abcb.md)"
+        },
+        {
+          "title": "ExplosionPack · LightingBurst",
+          "group": "Explosion",
+          "image": "../gallery/effects/explosion/d0bab8f5b533.jpg",
+          "thumb": "thumbs/d0bab8f5b533.jpg",
+          "caption": "**ExplosionPack · LightingBurst**, from 2026 OS Jan-April (part 2)/ExplosionPack.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/explosion/d0bab8f5b533.md)"
+        },
+        {
+          "title": "CidIAmAtomic · Slashes3",
+          "group": "Explosion",
+          "image": "../gallery/effects/explosion/c5645c4c7d50.jpg",
+          "thumb": "thumbs/c5645c4c7d50.jpg",
+          "caption": "**CidIAmAtomic · Slashes3**, from 2026 OS Mar-April/CidIAmAtomic.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/explosion/c5645c4c7d50.md)"
+        },
+        {
+          "title": "Fire explosion",
+          "group": "Explosion",
+          "image": "../gallery/effects/explosion/acb7087801ae.jpg",
+          "thumb": "thumbs/acb7087801ae.jpg",
+          "caption": "**Fire explosion**, from 2026 OS Jan-April (part 2)/Fire explosion.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/explosion/acb7087801ae.md)"
+        },
+        {
+          "title": "IceExplosion",
+          "group": "Explosion",
+          "image": "../gallery/effects/explosion/8f69477f9552.jpg",
+          "thumb": "thumbs/8f69477f9552.jpg",
+          "caption": "**IceExplosion**, from 2026 OS Jan-April (part 2)/IceExplosion.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/explosion/8f69477f9552.md)"
+        },
+        {
+          "title": "Cinnamon · Explosion",
+          "group": "Explosion",
+          "image": "../gallery/effects/explosion/b65c89df275e.jpg",
+          "thumb": "thumbs/b65c89df275e.jpg",
+          "caption": "**Cinnamon · Explosion**, from 190 OS (Oct 2024-Mar 2026)/Cinnamon.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/explosion/b65c89df275e.md)"
+        },
+        {
+          "title": "glassComboOS · glassSlash2",
+          "group": "Slash",
+          "image": "../gallery/effects/slash/e68be036caa3.jpg",
+          "thumb": "thumbs/e68be036caa3.jpg",
+          "caption": "**glassComboOS · glassSlash2**, from 2026 OS Jan-April (part 2)/glassComboOS.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/slash/e68be036caa3.md)"
+        },
+        {
+          "title": "SacredSwords · Portal",
+          "group": "Slash",
+          "image": "../gallery/effects/slash/7332b80f6ea7.jpg",
+          "thumb": "thumbs/7332b80f6ea7.jpg",
+          "caption": "**SacredSwords · Portal**, from 2026 OS Mar-April/SacredSwords.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/slash/7332b80f6ea7.md)"
+        },
+        {
+          "title": "MoltenSlashes · Attachment1",
+          "group": "Slash",
+          "image": "../gallery/effects/slash/63020ef9dca0.jpg",
+          "thumb": "thumbs/63020ef9dca0.jpg",
+          "caption": "**MoltenSlashes · Attachment1**, from 2026 OS Jan-April (part 2)/MoltenSlashes.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/slash/63020ef9dca0.md)"
+        },
+        {
+          "title": "os · dull ur axe os is goated",
+          "group": "Slash",
+          "image": "../gallery/effects/slash/2c929d480787.jpg",
+          "thumb": "thumbs/2c929d480787.jpg",
+          "caption": "**os · dull ur axe os is goated**, from 2026 OS Jan-April (part 2)/os.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/slash/2c929d480787.md)"
+        },
+        {
+          "title": "MoltenSlashes · PullVFX",
+          "group": "Slash",
+          "image": "../gallery/effects/slash/0096e92dbea5.jpg",
+          "thumb": "thumbs/0096e92dbea5.jpg",
+          "caption": "**MoltenSlashes · PullVFX**, from 2026 OS Jan-April (part 2)/MoltenSlashes.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/slash/0096e92dbea5.md)"
+        },
+        {
+          "title": "slashes · pizza",
+          "group": "Slash",
+          "image": "../gallery/effects/slash/f4fefa4bc478.jpg",
+          "thumb": "thumbs/f4fefa4bc478.jpg",
+          "caption": "**slashes · pizza**, from 2026 OS Jan-April (part 2)/slashes.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/slash/f4fefa4bc478.md)"
+        },
+        {
+          "title": "Black White · h9",
+          "group": "Impact",
+          "image": "../gallery/effects/impact/e937fd217dcc.jpg",
+          "thumb": "thumbs/e937fd217dcc.jpg",
+          "caption": "**Black White · h9**, from 190 OS (Oct 2024-Mar 2026)/Black White.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/impact/e937fd217dcc.md)"
+        },
+        {
+          "title": "kick barrage · XNL ANIMS(Open Source)",
+          "group": "Impact",
+          "image": "../gallery/effects/impact/d269c33f2a0a.jpg",
+          "thumb": "thumbs/d269c33f2a0a.jpg",
+          "caption": "**kick barrage · XNL ANIMS(Open Source)**, from 2026 OS Jan-April (part 2)/kick barrage.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/impact/d269c33f2a0a.md)"
+        },
+        {
+          "title": "Vergil · Ground2",
+          "group": "Impact",
+          "image": "../gallery/effects/impact/aff199dac08d.jpg",
+          "thumb": "thumbs/aff199dac08d.jpg",
+          "caption": "**Vergil · Ground2**, from 190 OS (Oct 2024-Mar 2026)/Vergil.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/impact/aff199dac08d.md)"
+        },
+        {
+          "title": "wallcomboos (1) · ground1",
+          "group": "Impact",
+          "image": "../gallery/effects/impact/f179743ad3c1.jpg",
+          "thumb": "thumbs/f179743ad3c1.jpg",
+          "caption": "**wallcomboos (1) · ground1**, from 2026 OS Mar-April/wallcomboos (1).rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/impact/f179743ad3c1.md)"
+        },
+        {
+          "title": "WukongSpinRushVFXos · Slam1",
+          "group": "Impact",
+          "image": "../gallery/effects/impact/ea2342503619.jpg",
+          "thumb": "thumbs/ea2342503619.jpg",
+          "caption": "**WukongSpinRushVFXos · Slam1**, from 2026 OS Mar-April/WukongSpinRushVFXos.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/impact/ea2342503619.md)"
+        },
+        {
+          "title": "hakariOSby mmy · impactWU",
+          "group": "Impact",
+          "image": "../gallery/effects/impact/8e7cd9fc76b3.jpg",
+          "thumb": "thumbs/8e7cd9fc76b3.jpg",
+          "caption": "**hakariOSby mmy · impactWU**, from 2026 OS Jan-April (part 2)/hakariOSby mmy.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/impact/8e7cd9fc76b3.md)"
+        },
+        {
+          "title": "YujiThings · FinalHitModel",
+          "group": "Impact",
+          "image": "../gallery/effects/impact/53681671d73f.jpg",
+          "thumb": "thumbs/53681671d73f.jpg",
+          "caption": "**YujiThings · FinalHitModel**, from 2026 OS Jan-April (part 2)/YujiThings.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/impact/53681671d73f.md)"
+        },
+        {
+          "title": "Sukuna Aura · Right Leg",
+          "group": "Aura",
+          "image": "../gallery/effects/aura/ca02a0ef8c5a.jpg",
+          "thumb": "thumbs/ca02a0ef8c5a.jpg",
+          "caption": "**Sukuna Aura · Right Leg**, from 2026 OS Jan-April (part 2)/Sukuna Aura.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/aura/ca02a0ef8c5a.md)"
+        },
+        {
+          "title": "Sukuna Aura · Right Arm",
+          "group": "Aura",
+          "image": "../gallery/effects/aura/169d8de5f532.jpg",
+          "thumb": "thumbs/169d8de5f532.jpg",
+          "caption": "**Sukuna Aura · Right Arm**, from 2026 OS Jan-April (part 2)/Sukuna Aura.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/aura/169d8de5f532.md)"
+        },
+        {
+          "title": "tatsumakirip",
+          "group": "Aura",
+          "image": "../gallery/effects/aura/dfdc1ff4eaa4.jpg",
+          "thumb": "thumbs/dfdc1ff4eaa4.jpg",
+          "caption": "**tatsumakirip**, from 2026 OS Mar-April/tatsumakirip.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/aura/dfdc1ff4eaa4.md)"
+        },
+        {
+          "title": "Voidstrike · HandAura",
+          "group": "Aura",
+          "image": "../gallery/effects/aura/d4822fa4128e.jpg",
+          "thumb": "thumbs/d4822fa4128e.jpg",
+          "caption": "**Voidstrike · HandAura**, from 2026 OS Mar-April/Voidstrike.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/aura/d4822fa4128e.md)"
+        },
+        {
+          "title": "Charge Up",
+          "group": "Aura",
+          "image": "../gallery/effects/aura/ace632d5c265.jpg",
+          "thumb": "thumbs/ace632d5c265.jpg",
+          "caption": "**Charge Up**, from 2026 OS Jan-April (part 2)/Charge Up.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/aura/ace632d5c265.md)"
+        },
+        {
+          "title": "angel aura · WingsTest",
+          "group": "Aura",
+          "image": "../gallery/effects/aura/a71fc16cc7b0.jpg",
+          "thumb": "thumbs/a71fc16cc7b0.jpg",
+          "caption": "**angel aura · WingsTest**, from 2026 OS Jan-April (part 2)/angel aura.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/aura/a71fc16cc7b0.md)"
+        },
+        {
+          "title": "Voidflare · Aura",
+          "group": "Aura",
+          "image": "../gallery/effects/aura/79f04711219b.jpg",
+          "thumb": "thumbs/79f04711219b.jpg",
+          "caption": "**Voidflare · Aura**, from 2026 OS Mar-April/Voidflare.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/aura/79f04711219b.md)"
+        },
+        {
+          "title": "Light sacred jewel · Dash",
+          "group": "Beam",
+          "image": "../gallery/effects/beam/f7c71691a378.jpg",
+          "thumb": "thumbs/f7c71691a378.jpg",
+          "caption": "**Light sacred jewel · Dash**, from 2026 OS Mar-April/Light sacred jewel.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/beam/f7c71691a378.md)"
+        },
+        {
+          "title": "ZoltraakSpellVFX · ShotEf",
+          "group": "Beam",
+          "image": "../gallery/effects/beam/d6a216ec5995.jpg",
+          "thumb": "thumbs/d6a216ec5995.jpg",
+          "caption": "**ZoltraakSpellVFX · ShotEf**, from 2026 OS Jan-April (part 2)/ZoltraakSpellVFX.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/beam/d6a216ec5995.md)"
+        },
+        {
+          "title": "purple · TestingPart",
+          "group": "Beam",
+          "image": "../gallery/effects/beam/ad89e82f9154.jpg",
+          "thumb": "thumbs/ad89e82f9154.jpg",
+          "caption": "**purple · TestingPart**, from 2026 OS Jan-April (part 2)/purple.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/beam/ad89e82f9154.md)"
+        },
+        {
+          "title": "Purple · Yaversu",
+          "group": "Beam",
+          "image": "../gallery/effects/beam/79af1f3a498d.jpg",
+          "thumb": "thumbs/79af1f3a498d.jpg",
+          "caption": "**Purple · Yaversu**, from 2026 OS Mar-April/Purple.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/beam/79af1f3a498d.md)"
+        },
+        {
+          "title": "prototypebeam · Prototype 2",
+          "group": "Beam",
+          "image": "../gallery/effects/beam/f4248717e073.jpg",
+          "thumb": "thumbs/f4248717e073.jpg",
+          "caption": "**prototypebeam · Prototype 2**, from 190 OS (Oct 2024-Mar 2026)/prototypebeam.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/beam/f4248717e073.md)"
+        },
+        {
+          "title": "bloody orbs · Shared",
+          "group": "Beam",
+          "image": "../gallery/effects/beam/ebf853272c64.jpg",
+          "thumb": "thumbs/ebf853272c64.jpg",
+          "caption": "**bloody orbs · Shared**, from 190 OS (Oct 2024-Mar 2026)/bloody orbs.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/beam/ebf853272c64.md)"
+        },
+        {
+          "title": "Unfinished · Blue Beam",
+          "group": "Beam",
+          "image": "../gallery/effects/beam/b72098bc93a1.jpg",
+          "thumb": "thumbs/b72098bc93a1.jpg",
+          "caption": "**Unfinished · Blue Beam**, from 190 OS (Oct 2024-Mar 2026)/Unfinished.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/beam/b72098bc93a1.md)"
+        },
+        {
+          "title": "random orb",
+          "group": "Projectile",
+          "image": "../gallery/effects/projectile/f7daccbc3ddd.jpg",
+          "thumb": "thumbs/f7daccbc3ddd.jpg",
+          "caption": "**random orb**, from 2026 OS Jan-April (part 2)/random orb.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/projectile/f7daccbc3ddd.md)"
+        },
+        {
+          "title": "ArtemisArrowRainOS (2) · Weapons",
+          "group": "Projectile",
+          "image": "../gallery/effects/projectile/de38a5c20879.jpg",
+          "thumb": "thumbs/de38a5c20879.jpg",
+          "caption": "**ArtemisArrowRainOS (2) · Weapons**, from 2026 OS Mar-April/ArtemisArrowRainOS (2).rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/projectile/de38a5c20879.md)"
+        },
+        {
+          "title": "EVENT PLACE · Ball",
+          "group": "Projectile",
+          "image": "../gallery/effects/projectile/d62996d5679c.jpg",
+          "thumb": "thumbs/d62996d5679c.jpg",
+          "caption": "**EVENT PLACE · Ball**, from 190 OS (Oct 2024-Mar 2026)/EVENT PLACE.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/projectile/d62996d5679c.md)"
+        },
+        {
+          "title": "Projectile Move · YoruR15",
+          "group": "Projectile",
+          "image": "../gallery/effects/projectile/c7fe3995c7de.jpg",
+          "thumb": "thumbs/c7fe3995c7de.jpg",
+          "caption": "**Projectile Move · YoruR15**, from 2026 OS Jan-April (part 2)/Projectile Move.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/projectile/c7fe3995c7de.md)"
+        },
+        {
+          "title": "ball · Don Lorenzo",
+          "group": "Projectile",
+          "image": "../gallery/effects/projectile/79f54bf1d241.jpg",
+          "thumb": "thumbs/79f54bf1d241.jpg",
+          "caption": "**ball · Don Lorenzo**, from 2026 OS Jan-April (part 2)/ball.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/projectile/79f54bf1d241.md)"
+        },
+        {
+          "title": "christmaswowwowow · christmasprojectile",
+          "group": "Projectile",
+          "image": "../gallery/effects/projectile/4dbd242adaf5.jpg",
+          "thumb": "thumbs/4dbd242adaf5.jpg",
+          "caption": "**christmaswowwowow · christmasprojectile**, from 190 OS (Oct 2024-Mar 2026)/christmaswowwowow.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/projectile/4dbd242adaf5.md)"
+        },
+        {
+          "title": "ArtemisArrowRainOS (2)",
+          "group": "Projectile",
+          "image": "../gallery/effects/projectile/38dac72930b4.jpg",
+          "thumb": "thumbs/38dac72930b4.jpg",
+          "caption": "**ArtemisArrowRainOS (2)**, from 2026 OS Mar-April/ArtemisArrowRainOS (2).rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/projectile/38dac72930b4.md)"
+        },
+        {
+          "title": "LightingPillar · Debris30",
+          "group": "Lightning",
+          "image": "../gallery/effects/lightning/6bd2745beea6.jpg",
+          "thumb": "thumbs/6bd2745beea6.jpg",
+          "caption": "**LightingPillar · Debris30**, from 2026 OS Jan-April (part 2)/LightingPillar.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/lightning/6bd2745beea6.md)"
+        },
+        {
+          "title": "LightingPillar · Lightning",
+          "group": "Lightning",
+          "image": "../gallery/effects/lightning/7363005673d2.jpg",
+          "thumb": "thumbs/7363005673d2.jpg",
+          "caption": "**LightingPillar · Lightning**, from 2026 OS Jan-April (part 2)/LightingPillar.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/lightning/7363005673d2.md)"
+        },
+        {
+          "title": "Voidstrike · handeff",
+          "group": "Lightning",
+          "image": "../gallery/effects/lightning/69f2a565d257.jpg",
+          "thumb": "thumbs/69f2a565d257.jpg",
+          "caption": "**Voidstrike · handeff**, from 2026 OS Mar-April/Voidstrike.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/lightning/69f2a565d257.md)"
+        },
+        {
+          "title": "AnemoiaAndLighting",
+          "group": "Lightning",
+          "image": "../gallery/effects/lightning/288977e54391.jpg",
+          "thumb": "thumbs/288977e54391.jpg",
+          "caption": "**AnemoiaAndLighting**, from 2026 OS Jan-April (part 2)/AnemoiaAndLighting.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/lightning/288977e54391.md)"
+        },
+        {
+          "title": "lightningburst · Debris",
+          "group": "Lightning",
+          "image": "../gallery/effects/lightning/5b3db2b419f7.jpg",
+          "thumb": "thumbs/5b3db2b419f7.jpg",
+          "caption": "**lightningburst · Debris**, from 190 OS (Oct 2024-Mar 2026)/lightningburst.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/lightning/5b3db2b419f7.md)"
+        },
+        {
+          "title": "lightningos · Character",
+          "group": "Lightning",
+          "image": "../gallery/effects/lightning/7a7a6d0cb951.jpg",
+          "thumb": "thumbs/7a7a6d0cb951.jpg",
+          "caption": "**lightningos · Character**, from 190 OS (Oct 2024-Mar 2026)/lightningos.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/lightning/7a7a6d0cb951.md)"
+        },
+        {
+          "title": "The sun!",
+          "group": "Fire",
+          "image": "../gallery/effects/fire/56ff37281fe7.jpg",
+          "thumb": "thumbs/56ff37281fe7.jpg",
+          "caption": "**The sun!**, from 2026 OS Jan-April (part 2)/The sun!.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/fire/56ff37281fe7.md)"
+        },
+        {
+          "title": "flame2",
+          "group": "Fire",
+          "image": "../gallery/effects/fire/521e568eee6a.jpg",
+          "thumb": "thumbs/521e568eee6a.jpg",
+          "caption": "**flame2**, from 2026 OS Jan-April (part 2)/flame2.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/fire/521e568eee6a.md)"
+        },
+        {
+          "title": "flameos · Rig",
+          "group": "Fire",
+          "image": "../gallery/effects/fire/1fd017316313.jpg",
+          "thumb": "thumbs/1fd017316313.jpg",
+          "caption": "**flameos · Rig**, from 2026 OS Jan-April (part 2)/flameos.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/fire/1fd017316313.md)"
+        },
+        {
+          "title": "firevfx",
+          "group": "Fire",
+          "image": "../gallery/effects/fire/9e5d9d9528da.jpg",
+          "thumb": "thumbs/9e5d9d9528da.jpg",
+          "caption": "**firevfx**, from 2026 OS Jan-April (part 2)/firevfx.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/fire/9e5d9d9528da.md)"
+        },
+        {
+          "title": "oragnecubething · flairon",
+          "group": "Fire",
+          "image": "../gallery/effects/fire/d9609eb01ee4.jpg",
+          "thumb": "thumbs/d9609eb01ee4.jpg",
+          "caption": "**oragnecubething · flairon**, from 190 OS (Oct 2024-Mar 2026)/oragnecubething.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/fire/d9609eb01ee4.md)"
+        },
+        {
+          "title": "RoVfx Flame Slop",
+          "group": "Fire",
+          "image": "../gallery/effects/fire/818f3ffd4aef.jpg",
+          "thumb": "thumbs/818f3ffd4aef.jpg",
+          "caption": "**RoVfx Flame Slop**, from 190 OS (Oct 2024-Mar 2026)/RoVfx Flame Slop.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/fire/818f3ffd4aef.md)"
+        },
+        {
+          "title": "FireTowers · fire tower things1",
+          "group": "Fire",
+          "image": "../gallery/effects/fire/6f9f67b2a7cf.jpg",
+          "thumb": "thumbs/6f9f67b2a7cf.jpg",
+          "caption": "**FireTowers · fire tower things1**, from 190 OS (Oct 2024-Mar 2026)/FireTowers.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/fire/6f9f67b2a7cf.md)"
+        },
+        {
+          "title": "Ice",
+          "group": "Ice & water",
+          "image": "../gallery/effects/icewater/f94ba5a23040.jpg",
+          "thumb": "thumbs/f94ba5a23040.jpg",
+          "caption": "**Ice**, from 2026 OS Jan-April (part 2)/Ice.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/icewater/f94ba5a23040.md)"
+        },
+        {
+          "title": "polething · practice",
+          "group": "Ice & water",
+          "image": "../gallery/effects/icewater/50b56a6be8e6.jpg",
+          "thumb": "thumbs/50b56a6be8e6.jpg",
+          "caption": "**polething · practice**, from 2026 OS Mar-April/polething.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/icewater/50b56a6be8e6.md)"
+        },
+        {
+          "title": "Chara Giveaway · Step2",
+          "group": "Ice & water",
+          "image": "../gallery/effects/icewater/37b080b2910d.jpg",
+          "thumb": "thumbs/37b080b2910d.jpg",
+          "caption": "**Chara Giveaway · Step2**, from 190 OS (Oct 2024-Mar 2026)/Chara Giveaway.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/icewater/37b080b2910d.md)"
+        },
+        {
+          "title": "FrostOs",
+          "group": "Ice & water",
+          "image": "../gallery/effects/icewater/0695319f172d.jpg",
+          "thumb": "thumbs/0695319f172d.jpg",
+          "caption": "**FrostOs**, from 2026 OS Jan-April (part 2)/FrostOs.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/icewater/0695319f172d.md)"
+        },
+        {
+          "title": "icy · ice ",
+          "group": "Ice & water",
+          "image": "../gallery/effects/icewater/ab56eca4fb1c.jpg",
+          "thumb": "thumbs/ab56eca4fb1c.jpg",
+          "caption": "**icy · ice **, from 190 OS (Oct 2024-Mar 2026)/icy.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/icewater/ab56eca4fb1c.md)"
+        },
+        {
+          "title": "zzzanimpractice · Whirlwind VFX1",
+          "group": "Ice & water",
+          "image": "../gallery/effects/icewater/8679294aa869.jpg",
+          "thumb": "thumbs/8679294aa869.jpg",
+          "caption": "**zzzanimpractice · Whirlwind VFX1**, from 190 OS (Oct 2024-Mar 2026)/zzzanimpractice.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/icewater/8679294aa869.md)"
+        },
+        {
+          "title": "VoidStormClouds · Debris30",
+          "group": "Dark & portal",
+          "image": "../gallery/effects/darkportal/a449104719e7.jpg",
+          "thumb": "thumbs/a449104719e7.jpg",
+          "caption": "**VoidStormClouds · Debris30**, from 2026 OS Jan-April (part 2)/VoidStormClouds.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/darkportal/a449104719e7.md)"
+        },
+        {
+          "title": "DoomSlayer · 4",
+          "group": "Dark & portal",
+          "image": "../gallery/effects/darkportal/55f32e520bc4.jpg",
+          "thumb": "thumbs/55f32e520bc4.jpg",
+          "caption": "**DoomSlayer · 4**, from 2026 OS Mar-April/DoomSlayer.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/darkportal/55f32e520bc4.md)"
+        },
+        {
+          "title": "Collab (1)",
+          "group": "Dark & portal",
+          "image": "../gallery/effects/darkportal/e73b7ea4943e.jpg",
+          "thumb": "thumbs/e73b7ea4943e.jpg",
+          "caption": "**Collab (1)**, from 2026 OS Mar-April/Collab (1).rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/darkportal/e73b7ea4943e.md)"
+        },
+        {
+          "title": "DoomSlayer · Crucible",
+          "group": "Dark & portal",
+          "image": "../gallery/effects/darkportal/941b0d77b160.jpg",
+          "thumb": "thumbs/941b0d77b160.jpg",
+          "caption": "**DoomSlayer · Crucible**, from 2026 OS Mar-April/DoomSlayer.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/darkportal/941b0d77b160.md)"
+        },
+        {
+          "title": "Voidflare · Jump",
+          "group": "Dark & portal",
+          "image": "../gallery/effects/darkportal/80d86b0489f6.jpg",
+          "thumb": "thumbs/80d86b0489f6.jpg",
+          "caption": "**Voidflare · Jump**, from 2026 OS Mar-April/Voidflare.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/darkportal/80d86b0489f6.md)"
+        },
+        {
+          "title": "tatsumakirip · User",
+          "group": "Dark & portal",
+          "image": "../gallery/effects/darkportal/783fb2166dc6.jpg",
+          "thumb": "thumbs/783fb2166dc6.jpg",
+          "caption": "**tatsumakirip · User**, from 2026 OS Mar-April/tatsumakirip.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/darkportal/783fb2166dc6.md)"
+        },
+        {
+          "title": "WrathPumpHalloween · lamp2",
+          "group": "Holy & other",
+          "image": "../gallery/effects/misc/174b4feeb18f.jpg",
+          "thumb": "thumbs/174b4feeb18f.jpg",
+          "caption": "**WrathPumpHalloween · lamp2**, from 2026 OS Jan-April (part 2)/WrathPumpHalloween.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/misc/174b4feeb18f.md)"
+        },
+        {
+          "title": "ahhellnahbhhh · Pull",
+          "group": "Holy & other",
+          "image": "../gallery/effects/misc/fea421530c94.jpg",
+          "thumb": "thumbs/fea421530c94.jpg",
+          "caption": "**ahhellnahbhhh · Pull**, from 2026 OS Jan-April (part 2)/ahhellnahbhhh.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/misc/fea421530c94.md)"
+        },
+        {
+          "title": "jane juliet lets larp",
+          "group": "Holy & other",
+          "image": "../gallery/effects/misc/fc291adfbbff.jpg",
+          "thumb": "thumbs/fc291adfbbff.jpg",
+          "caption": "**jane juliet lets larp**, from 2026 OS Jan-April (part 2)/jane juliet lets larp.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/misc/fc291adfbbff.md)"
+        },
+        {
+          "title": "WrathPumpHalloween · Head",
+          "group": "Holy & other",
+          "image": "../gallery/effects/misc/fc25b1ce31bb.jpg",
+          "thumb": "thumbs/fc25b1ce31bb.jpg",
+          "caption": "**WrathPumpHalloween · Head**, from 2026 OS Jan-April (part 2)/WrathPumpHalloween.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/misc/fc25b1ce31bb.md)"
+        },
+        {
+          "title": "yum · Gon",
+          "group": "Holy & other",
+          "image": "../gallery/effects/misc/ea235b3b244f.jpg",
+          "thumb": "thumbs/ea235b3b244f.jpg",
+          "caption": "**yum · Gon**, from 2026 OS Jan-April (part 2)/yum.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/misc/ea235b3b244f.md)"
+        },
+        {
+          "title": "galoaxy!!! · R6",
+          "group": "Holy & other",
+          "image": "../gallery/effects/misc/c064a4796d09.jpg",
+          "thumb": "thumbs/c064a4796d09.jpg",
+          "caption": "**galoaxy!!! · R6**, from 2026 OS Jan-April (part 2)/galoaxy!!!.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/misc/c064a4796d09.md)"
+        },
+        {
+          "title": "GoldenAtmosphere",
+          "group": "Holy & other",
+          "image": "../gallery/effects/misc/db693743ee74.jpg",
+          "thumb": "thumbs/db693743ee74.jpg",
+          "caption": "**GoldenAtmosphere**, from 2026 OS Jan-April (part 2)/GoldenAtmosphere.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/misc/db693743ee74.md)"
+        },
+        {
+          "title": "NEW_SKILL_Mochi_-_Update_4_-_Arklight_Studio",
+          "group": "Holy & other",
+          "image": "../gallery/effects/misc/e83e1882d477.jpg",
+          "thumb": "thumbs/e83e1882d477.jpg",
+          "caption": "**NEW_SKILL_Mochi_-_Update_4_-_Arklight_Studio**, from Older OS (2025 and older)/important (cool) rbx (Nov 2023)/NEW_SKILL_Mochi_-_Update_4_-_Arklight_Studio.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/misc/e83e1882d477.md)"
+        },
+        {
+          "title": "Skyrim Healing",
+          "group": "Holy & other",
+          "image": "../gallery/effects/misc/2d159f40caf9.jpg",
+          "thumb": "thumbs/2d159f40caf9.jpg",
+          "caption": "**Skyrim Healing**, from Older OS (2025 and older)/Oct 2024 - Jan 2025/Skyrim Healing.rbxm. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/misc/2d159f40caf9.md)"
+        },
+        {
+          "title": "NEW_SKILL_Mochi_-_Update_4_-_Arklight_Studio",
+          "group": "Holy & other",
+          "image": "../gallery/effects/misc/01c9657c80d8.jpg",
+          "thumb": "thumbs/01c9657c80d8.jpg",
+          "caption": "**NEW_SKILL_Mochi_-_Update_4_-_Arklight_Studio**, from Older OS (2025 and older)/important (cool) rbx (Nov 2023)/NEW_SKILL_Mochi_-_Update_4_-_Arklight_Studio.rbxl. [Layer values](https://github.com/Frxctured/roblox-vfxmith/blob/main/library/cards/misc/01c9657c80d8.md)"
+        }
+      ],
+      "show": 8
+    },
+    {
+      "type": "text",
+      "id": "safety",
+      "title": "Credits and safety",
+      "paragraphs": [
+        "The reference effects belong to the creators who shared them. The downloadable pack has every script removed."
+      ],
+      "links": [
+        {
+          "label": "Security review",
+          "url": "https://github.com/Frxctured/roblox-vfxmith/blob/main/SECURITY.md"
+        },
+        {
+          "label": "What is in the pack",
+          "url": "https://github.com/Frxctured/roblox-vfxmith/blob/main/PACK.md"
+        },
+        {
+          "label": "Third-party terms",
+          "url": "https://github.com/Frxctured/roblox-vfxmith/blob/main/THIRD_PARTY.md"
+        }
+      ]
+    }
+  ],
+  "footer": "MIT licensed. Not affiliated with Roblox or Anthropic. [Credits](https://github.com/Frxctured/roblox-vfxmith#credits)",
+  "download": "https://github.com/Frxctured/roblox-vfxmith/releases/latest/download/vfxmith-plugin.zip"
+}
